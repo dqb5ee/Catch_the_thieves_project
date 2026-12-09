@@ -1,0 +1,266 @@
+18:03:31 [producer] connected
+18:03:31 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:03:31Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":988,"production_run":"unused"}
+18:03:40 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:03:50 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:04:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:04:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:04:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:04:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:04:31 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:04:31 [producer] connected
+18:04:31 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:04:31Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":928,"production_run":"unused"}
+18:04:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:04:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:05:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:05:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:05:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:05:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:05:31 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:05:31 [producer] connected
+18:05:31 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:05:31Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":868,"production_run":"unused"}
+18:05:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:05:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:06:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:06:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:06:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:06:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:06:31 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:06:32 [producer] connected
+18:06:32 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:06:32Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":807,"production_run":"unused"}
+18:06:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:06:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:07:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:07:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:07:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:07:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:07:32 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:07:32 [producer] connected
+18:07:32 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:07:32Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":747,"production_run":"unused"}
+18:07:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:07:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:08:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:08:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:08:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:08:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:08:32 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:08:32 [producer] connected
+18:08:32 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:08:32Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":687,"production_run":"unused"}
+18:08:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:08:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:09:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:09:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:09:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:09:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:09:32 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:09:32 [producer] connected
+18:09:33 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:09:33Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":626,"production_run":"unused"}
+18:09:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:09:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:10:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:10:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:10:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:10:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:10:32 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:10:33 [producer] connected
+18:10:33 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:10:33Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":566,"production_run":"unused"}
+18:10:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:10:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:11:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:11:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:11:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:11:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:11:33 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:11:33 [producer] connected
+18:11:33 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:11:33Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":506,"production_run":"unused"}
+18:11:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:11:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:12:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:12:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:12:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:12:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:12:33 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:12:34 [producer] connected
+18:12:34 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:12:34Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":445,"production_run":"unused"}
+18:12:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:12:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:13:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:13:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:13:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:13:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:13:34 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:13:34 [producer] connected
+18:13:34 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:13:34Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":385,"production_run":"unused"}
+18:13:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:13:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:14:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:14:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:14:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:14:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:14:34 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:14:34 [producer] connected
+18:14:34 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:14:34Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":325,"production_run":"unused"}
+18:14:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:14:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:15:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:15:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:15:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:15:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:15:34 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:15:35 [producer] connected
+18:15:35 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:15:35Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":264,"production_run":"unused"}
+18:15:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:15:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:16:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:16:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:16:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:16:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:16:35 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:16:35 [producer] connected
+18:16:35 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:16:35Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":204,"production_run":"unused"}
+18:16:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:16:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:17:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:17:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:17:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:17:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:17:35 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:17:35 [producer] connected
+18:17:35 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:17:35Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":144,"production_run":"unused"}
+18:17:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:17:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:18:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:18:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:18:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:18:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:18:35 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:18:35 [producer] connected
+18:18:35 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:18:36Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":83,"production_run":"unused"}
+18:18:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:18:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:19:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:19:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:19:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:19:31 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:19:36 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+18:19:36 [producer] connected
+18:19:36 [producer] HELLO {"type":"HELLO","endpoint":"production","student_id":"dqb5ee","server_time":"2026-12-09T18:19:36Z","status":"waiting","round_id":"prod-20261209T182000Z","round_start":"2026-12-09T18:20:00Z","starts_in_secs":23,"production_run":"unused"}
+18:19:41 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:19:51 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+18:20:00 [producer] BOS: round started
+18:20:01 [producer] received=63 produced=64 delivered=63 failed=0 queued=0
+18:20:11 [producer] received=468 produced=469 delivered=468 failed=0 queued=0
+18:20:21 [producer] received=881 produced=882 delivered=881 failed=0 queued=0
+18:20:31 [producer] received=1304 produced=1305 delivered=1304 failed=0 queued=0
+18:20:41 [producer] received=1736 produced=1737 delivered=1736 failed=0 queued=0
+18:20:51 [producer] received=2177 produced=2178 delivered=2177 failed=0 queued=0
+18:21:01 [producer] received=2628 produced=2629 delivered=2628 failed=0 queued=0
+18:21:11 [producer] received=3089 produced=3090 delivered=3087 failed=0 queued=0
+18:21:21 [producer] received=3560 produced=3561 delivered=3560 failed=0 queued=0
+18:21:31 [producer] received=4042 produced=4043 delivered=4042 failed=0 queued=0
+18:21:41 [producer] received=4534 produced=4535 delivered=4534 failed=0 queued=0
+18:21:51 [producer] received=5035 produced=5036 delivered=5033 failed=0 queued=0
+18:22:01 [producer] received=5550 produced=5551 delivered=5550 failed=0 queued=0
+18:22:11 [producer] received=6076 produced=6077 delivered=6076 failed=0 queued=0
+18:22:21 [producer] received=6612 produced=6613 delivered=6612 failed=0 queued=0
+18:22:31 [producer] received=7162 produced=7163 delivered=7162 failed=0 queued=0
+18:22:41 [producer] received=7724 produced=7725 delivered=7724 failed=0 queued=0
+18:22:51 [producer] received=8296 produced=8297 delivered=8296 failed=0 queued=0
+18:23:01 [producer] received=8883 produced=8884 delivered=8883 failed=0 queued=0
+18:23:11 [producer] received=9482 produced=9483 delivered=9482 failed=0 queued=0
+18:23:21 [producer] received=10094 produced=10095 delivered=10094 failed=0 queued=0
+18:23:31 [producer] received=10718 produced=10719 delivered=10718 failed=0 queued=0
+18:23:41 [producer] received=11360 produced=11361 delivered=11360 failed=0 queued=0
+18:23:51 [producer] received=12013 produced=12014 delivered=12012 failed=0 queued=0
+18:24:01 [producer] received=12680 produced=12681 delivered=12680 failed=0 queued=0
+18:24:11 [producer] received=13362 produced=13363 delivered=13362 failed=0 queued=0
+18:24:21 [producer] received=14059 produced=14060 delivered=14058 failed=0 queued=0
+18:24:31 [producer] received=14775 produced=14776 delivered=14775 failed=0 queued=0
+18:24:41 [producer] received=15504 produced=15505 delivered=15503 failed=0 queued=0
+18:24:51 [producer] received=16249 produced=16250 delivered=16249 failed=0 queued=0
+18:25:01 [producer] received=17011 produced=17012 delivered=17011 failed=0 queued=0
+18:25:11 [producer] received=17786 produced=17787 delivered=17786 failed=0 queued=0
+18:25:21 [producer] received=18584 produced=18585 delivered=18584 failed=0 queued=0
+18:25:31 [producer] received=19397 produced=19398 delivered=19397 failed=0 queued=0
+18:25:41 [producer] received=20227 produced=20228 delivered=20227 failed=0 queued=0
+18:25:51 [producer] received=21077 produced=21078 delivered=21077 failed=0 queued=0
+18:26:01 [producer] received=21944 produced=21945 delivered=21944 failed=0 queued=0
+18:26:11 [producer] received=22831 produced=22832 delivered=22831 failed=0 queued=0
+18:26:21 [producer] received=23737 produced=23738 delivered=23737 failed=0 queued=0
+18:26:31 [producer] received=24664 produced=24665 delivered=24663 failed=0 queued=0
+18:26:41 [producer] received=25607 produced=25608 delivered=25606 failed=0 queued=0
+18:26:51 [producer] received=26578 produced=26579 delivered=26578 failed=0 queued=0
+18:27:01 [producer] received=27568 produced=27569 delivered=27563 failed=0 queued=0
+18:27:11 [producer] received=28579 produced=28580 delivered=28579 failed=0 queued=0
+18:27:21 [producer] received=29612 produced=29613 delivered=29612 failed=0 queued=0
+18:27:31 [producer] received=30668 produced=30669 delivered=30668 failed=0 queued=0
+18:27:41 [producer] received=31747 produced=31748 delivered=31743 failed=0 queued=0
+18:27:51 [producer] received=32850 produced=32851 delivered=32849 failed=0 queued=0
+18:28:01 [producer] received=33978 produced=33979 delivered=33977 failed=0 queued=0
+18:28:11 [producer] received=35131 produced=35132 delivered=35131 failed=0 queued=0
+18:28:21 [producer] received=36307 produced=36308 delivered=36307 failed=0 queued=0
+18:28:31 [producer] received=37511 produced=37512 delivered=37510 failed=0 queued=0
+18:28:41 [producer] received=38741 produced=38742 delivered=38741 failed=0 queued=0
+18:28:51 [producer] received=39998 produced=39999 delivered=39997 failed=0 queued=0
+18:29:01 [producer] received=41282 produced=41283 delivered=41281 failed=0 queued=0
+18:29:11 [producer] received=42597 produced=42598 delivered=42597 failed=0 queued=0
+18:29:21 [producer] received=43932 produced=43933 delivered=43931 failed=0 queued=0
+18:29:31 [producer] received=45311 produced=45312 delivered=45311 failed=0 queued=0
+18:29:41 [producer] received=46713 produced=46714 delivered=46712 failed=0 queued=0
+18:29:51 [producer] received=48144 produced=48145 delivered=48144 failed=0 queued=0
+18:30:01 [producer] received=49612 produced=49613 delivered=49611 failed=0 queued=0
+18:30:11 [producer] received=51107 produced=51108 delivered=51107 failed=0 queued=0
+18:30:21 [producer] received=52636 produced=52637 delivered=52635 failed=0 queued=0
+18:30:31 [producer] received=54201 produced=54202 delivered=54200 failed=0 queued=0
+18:30:41 [producer] received=55799 produced=55800 delivered=55796 failed=0 queued=0
+18:30:51 [producer] received=57430 produced=57431 delivered=57425 failed=0 queued=0
+18:31:01 [producer] received=59098 produced=59099 delivered=59098 failed=0 queued=0
+18:31:11 [producer] received=60806 produced=60807 delivered=60803 failed=0 queued=0
+18:31:21 [producer] received=62546 produced=62547 delivered=62546 failed=0 queued=0
+18:31:31 [producer] received=64332 produced=64333 delivered=64326 failed=0 queued=0
+18:31:41 [producer] received=66154 produced=66155 delivered=66153 failed=0 queued=0
+18:31:51 [producer] received=68014 produced=68015 delivered=68013 failed=0 queued=0
+18:32:01 [producer] received=69919 produced=69920 delivered=69915 failed=0 queued=0
+18:32:11 [producer] received=71863 produced=71864 delivered=71863 failed=0 queued=0
+18:32:21 [producer] received=73851 produced=73852 delivered=73845 failed=0 queued=0
+18:32:31 [producer] received=75884 produced=75885 delivered=75883 failed=0 queued=0
+18:32:41 [producer] received=77961 produced=77962 delivered=77960 failed=0 queued=0
+18:32:51 [producer] received=80078 produced=80079 delivered=80068 failed=0 queued=0
+18:33:01 [producer] received=82250 produced=82251 delivered=82249 failed=0 queued=0
+18:33:11 [producer] received=84466 produced=84467 delivered=84466 failed=0 queued=0
+18:33:21 [producer] received=86733 produced=86734 delivered=86733 failed=0 queued=0
+18:33:31 [producer] received=89046 produced=89047 delivered=89046 failed=0 queued=0
+18:33:41 [producer] received=91415 produced=91416 delivered=91412 failed=0 queued=0
+18:33:51 [producer] received=93833 produced=93834 delivered=93832 failed=0 queued=0
+18:34:01 [producer] received=96306 produced=96307 delivered=96305 failed=0 queued=0
+18:34:11 [producer] received=98831 produced=98832 delivered=98829 failed=0 queued=0
+18:34:21 [producer] received=101412 produced=101413 delivered=101412 failed=0 queued=0
+18:34:31 [producer] received=104047 produced=104048 delivered=104046 failed=0 queued=0
+18:34:41 [producer] received=106745 produced=106746 delivered=106744 failed=0 queued=0
+18:34:51 [producer] received=109503 produced=109504 delivered=109503 failed=0 queued=0
+18:35:01 [producer] received=112319 produced=112320 delivered=112318 failed=0 queued=0
+18:35:11 [producer] received=115200 produced=115201 delivered=115199 failed=0 queued=0
+18:35:21 [producer] received=118144 produced=118145 delivered=118141 failed=0 queued=0
+18:35:31 [producer] received=121146 produced=121147 delivered=121145 failed=0 queued=0
+18:35:41 [producer] received=124224 produced=124225 delivered=124217 failed=0 queued=0
+18:35:51 [producer] received=127368 produced=127369 delivered=127367 failed=0 queued=0
+18:36:01 [producer] received=130575 produced=130576 delivered=130574 failed=0 queued=0
+18:36:11 [producer] received=133855 produced=133856 delivered=133854 failed=0 queued=0
+18:36:21 [producer] received=137215 produced=137216 delivered=137214 failed=0 queued=0
+18:36:31 [producer] received=140641 produced=140642 delivered=140637 failed=0 queued=0
+18:36:41 [producer] received=144145 produced=144146 delivered=144144 failed=0 queued=0
+18:36:51 [producer] received=147725 produced=147726 delivered=147722 failed=0 queued=0
+18:37:01 [producer] received=151385 produced=151386 delivered=151382 failed=0 queued=0
+18:37:11 [producer] received=155124 produced=155125 delivered=155116 failed=0 queued=0
+18:37:21 [producer] received=158945 produced=158946 delivered=158938 failed=0 queued=0
+18:37:31 [producer] received=162853 produced=162854 delivered=162847 failed=0 queued=0
+18:37:41 [producer] received=166846 produced=166847 delivered=166844 failed=0 queued=0
+18:37:51 [producer] received=170928 produced=170929 delivered=170927 failed=0 queued=0
+18:38:01 [producer] received=175100 produced=175101 delivered=175099 failed=0 queued=0
+18:38:11 [producer] received=179362 produced=179363 delivered=179358 failed=0 queued=0
+18:38:21 [producer] received=183720 produced=183721 delivered=183718 failed=0 queued=0
+18:38:32 [producer] received=188171 produced=188172 delivered=188167 failed=0 queued=0
+18:38:42 [producer] received=192723 produced=192724 delivered=192719 failed=0 queued=0
+18:38:52 [producer] received=197378 produced=197379 delivered=197374 failed=0 queued=0
+18:38:59 [producer] EOS {"type":"EOS","total_events":201145,"swipes":200000,"notes":95,"duplicates":1050}
+18:38:59 [producer] EOS: flushed to Kafka, 0 undelivered, 0 failed
+18:38:59 [producer] done: received=201145 produced=201147 delivered=201147 failed=0

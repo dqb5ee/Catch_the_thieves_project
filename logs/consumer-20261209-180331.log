@@ -1,0 +1,886 @@
+18:03:32 [consumer] alert sender consuming fraud-alerts, posting to http://8zbjmo41-data.pods.uvarc.io/alert
+18:03:32 [consumer] note parser consuming swipes, model nvidia/nemotron-3.5-super-vl-120b-a12b, log logs/notes-20261209-180331.jsonl
+18:03:32 [consumer] consuming swipes from redpanda:9092
+18:03:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:03:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:04:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:04:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:04:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:04:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:04:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:04:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:05:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:05:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:05:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:05:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:05:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:05:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:06:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:06:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:06:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:06:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:06:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:06:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:07:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:07:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:07:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:07:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:07:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:07:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:08:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:08:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:08:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:08:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:08:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:08:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:09:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:09:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:09:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:09:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:09:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:09:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:10:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:10:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:10:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:10:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:10:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:10:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:11:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:11:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:11:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:11:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:11:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:11:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:12:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:12:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:12:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:12:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:12:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:12:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:13:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:13:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:13:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:13:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:13:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:13:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:14:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:14:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:14:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:14:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:14:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:14:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:15:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:15:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:15:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:15:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:15:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:15:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:16:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:16:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:16:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:16:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:16:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:16:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:17:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:17:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:17:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:17:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:17:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:17:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:18:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:18:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:18:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:18:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:18:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:18:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:19:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:19:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:19:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:19:32 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:19:42 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:19:52 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:20:01 [consumer] BOS round_id=prod-20261209T182000Z sim_date=2035-10-14
+18:20:02 [consumer] messages=101 swipes=100 in_person=96 duplicates=1 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:20:11 [consumer] NOTE ntdadee664ee card=C-441448 travel city=Chicago 2035-11-13..2035-11-17
+18:20:12 [consumer] messages=511 swipes=509 in_person=475 duplicates=5 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:20:17 [consumer] NOTE nt7a51ddcf4f card=C-766454 travel city=Chicago 2035-11-18..2035-11-18
+18:20:22 [consumer] messages=923 swipes=920 in_person=854 duplicates=7 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:20:26 [consumer] NOTE nt6c8aceb839 card=C-680592 travel city=Boston 2035-10-14..2035-10-15
+18:20:32 [consumer] messages=1341 swipes=1337 in_person=1251 duplicates=7 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:20:42 [consumer] messages=1770 swipes=1766 in_person=1658 duplicates=7 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:20:52 [consumer] messages=2208 swipes=2204 in_person=2070 duplicates=12 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:20:57 [consumer] NOTE nt62c21065d2 card=C-495070 travel city=Denver 2035-11-26..2035-11-26
+18:21:02 [consumer] messages=2656 swipes=2651 in_person=2483 duplicates=13 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:21:12 [consumer] messages=3136 swipes=3131 in_person=2924 duplicates=15 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:21:17 [consumer] NOTE nt84c5bb7292 card=C-383159 travel city=Phoenix 2035-10-14..2035-10-15
+18:21:19 [consumer] NOTE nt2339552dff card=C-785847 travel city=Los Angeles 2035-10-14..2035-10-18
+18:21:20 [consumer] NOTE nt336dc64d4d card=C-201581 travel city=Boston 2035-10-14..2035-10-18
+18:21:22 [consumer] messages=3608 swipes=3600 in_person=3358 duplicates=19 suspected_travel=0 suppressed=0 excused=0 held=0 small=0 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:21:28 [consumer] NOTE nt8b16e526eb card=C-798861 travel city=London 2035-11-02..2035-11-02
+18:21:32 [consumer] messages=4088 swipes=4079 in_person=3800 duplicates=23 suspected_travel=0 suppressed=0 excused=0 held=0 small=1 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:21:37 [consumer] NOTE ntaa2efeb128 card=C-638220 travel city=Miami 2035-10-14..2035-10-15
+18:21:42 [consumer] messages=4571 swipes=4561 in_person=4251 duplicates=24 suspected_travel=0 suppressed=0 excused=0 held=0 small=1 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:21:46 [consumer] NOTE ntaf0f818aed card=C-427146 travel city=London 2035-10-14..2035-10-15
+18:21:52 [consumer] messages=5073 swipes=5062 in_person=4718 duplicates=28 suspected_travel=0 suppressed=0 excused=0 held=0 small=1 suspected_testing=0 suppressed_testing=0 travel_alerts=0 testing_alerts=0 alerts_written=0
+18:21:56 [consumer] NOTE nt84a60f9283 card=C-051540 travel city=Seattle 2035-10-14..2035-10-17
+18:21:58 [consumer] NOTE nt776c37149d card=C-879811 travel city=London 2035-11-11..2035-11-11
+18:22:00 [consumer] NOTE nt6badc9eaa7 card=C-833123 travel city=Houston 2035-10-14..2035-10-16
+18:22:02 [consumer] NOTE ntac04c76d1a card=C-127116 travel city=Seattle 2035-10-14..2035-10-19
+18:22:02 [consumer] SUSPECTED impossible_travel card=C-441448 txn=txfcbe35aaa965 event_time=2035-10-14T03:25:44.117Z speed=11,765 km/h
+18:22:02 [consumer] messages=5556 swipes=5568 in_person=5198 duplicates=31 suspected_travel=1 suppressed=0 excused=0 held=0 small=1 suspected_testing=0 suppressed_testing=0 travel_alerts=1 testing_alerts=0 alerts_written=1
+18:22:02 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T03:27:35.851Z"}
+18:22:07 [consumer] NOTE nt2a8d5366a8 card=C-027469 travel city=Seattle 2035-10-14..2035-10-17
+18:22:12 [consumer] messages=6108 swipes=6092 in_person=5695 duplicates=32 suspected_travel=1 suppressed=0 excused=0 held=0 small=3 suspected_testing=0 suppressed_testing=0 travel_alerts=1 testing_alerts=0 alerts_written=1
+18:22:18 [consumer] NOTE nt4ca6f22b84 card=C-417173 travel city=Denver 2035-10-14..2035-10-16
+18:22:19 [consumer] NOTE nte8a73e07f1 card=C-947471 travel city=Seattle 2035-10-14..2035-10-20
+18:22:21 [consumer] NOTE nt94b5c20ca1 card=C-031445 travel city=Phoenix 2035-10-14..2035-10-18
+18:22:22 [consumer] messages=6668 swipes=6648 in_person=6216 duplicates=35 suspected_travel=2 suppressed=1 excused=0 held=0 small=3 suspected_testing=0 suppressed_testing=0 travel_alerts=1 testing_alerts=0 alerts_written=1
+18:22:23 [consumer] NOTE nte58ab285c9 card=C-044910 travel city=Houston 2035-10-13..2035-10-18
+18:22:28 [consumer] NOTE nt90ac1a270b card=C-337590 travel city=Houston 2035-10-13..2035-10-20
+18:22:32 [consumer] messages=7212 swipes=7191 in_person=6726 duplicates=36 suspected_travel=2 suppressed=1 excused=0 held=0 small=3 suspected_testing=0 suppressed_testing=0 travel_alerts=1 testing_alerts=0 alerts_written=1
+18:22:35 [consumer] NOTE nt032a5c7854 card=C-220226 travel city=Los Angeles 2035-10-14..2035-10-18
+18:22:41 [consumer] NOTE ntead66507ba card=C-284176 travel city=Houston 2035-10-13..2035-10-19
+18:22:42 [consumer] messages=7768 swipes=7745 in_person=7234 duplicates=37 suspected_travel=2 suppressed=1 excused=0 held=0 small=3 suspected_testing=0 suppressed_testing=0 travel_alerts=1 testing_alerts=0 alerts_written=1
+18:22:46 [consumer] NOTE nt1f37c64c8f card=C-896234 travel city=Houston 2035-10-12..2035-10-15
+18:22:50 [consumer] SUSPECTED card_testing card=C-104655 txn=tx08d07d2cdfc4 event_time=2035-10-14T05:07:33.077Z tiny_swipes=5
+18:22:50 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T05:08:09.383Z"}
+18:22:52 [consumer] messages=8333 swipes=8309 in_person=7761 duplicates=39 suspected_travel=2 suppressed=1 excused=0 held=0 small=8 suspected_testing=1 suppressed_testing=0 travel_alerts=1 testing_alerts=1 alerts_written=2
+18:22:55 [consumer] NOTE nt68f7ab50cb card=C-678887 travel city=Phoenix 2035-10-14..2035-10-19
+18:22:58 [consumer] SUSPECTED impossible_travel card=C-883709 txn=tx723e56e8c4c4 event_time=2035-10-14T05:16:47.533Z speed=6,814 km/h
+18:23:01 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T05:20:09.949Z"}
+18:23:02 [consumer] messages=8946 swipes=8921 in_person=8321 duplicates=42 suspected_travel=3 suppressed=1 excused=0 held=0 small=8 suspected_testing=1 suppressed_testing=0 travel_alerts=2 testing_alerts=1 alerts_written=3
+18:23:06 [consumer] NOTE nt6b36947435 card=C-462299 travel city=Montreal 2035-10-13..2035-10-15
+18:23:07 [consumer] NOTE ntbb54dcb4ff card=C-512751 travel city=Phoenix 2035-11-14..2035-11-18
+18:23:11 [consumer] NOTE ntd6f589d348 card=C-552602 travel city=Boston 2035-10-14..2035-10-17
+18:23:12 [consumer] messages=9534 swipes=9506 in_person=8861 duplicates=43 suspected_travel=3 suppressed=1 excused=0 held=0 small=8 suspected_testing=1 suppressed_testing=0 travel_alerts=2 testing_alerts=1 alerts_written=3
+18:23:13 [consumer] NOTE nt480acc3ad8 card=C-304137 travel city=Phoenix 2035-10-14..2035-10-16
+18:23:22 [consumer] messages=10145 swipes=10116 in_person=9435 duplicates=45 suspected_travel=3 suppressed=1 excused=0 held=0 small=8 suspected_testing=1 suppressed_testing=0 travel_alerts=2 testing_alerts=1 alerts_written=3
+18:23:27 [consumer] NOTE nt5f15be14e0 card=C-531515 travel city=Houston 2035-10-30..2035-10-30
+18:23:28 [consumer] NOTE nt34c9749493 card=C-540499 travel city=Denver 2035-10-14..2035-10-17
+18:23:32 [consumer] NOTE nte337f8de44 card=C-704020 travel city=Denver 2035-10-13..2035-10-20
+18:23:32 [consumer] messages=10772 swipes=10740 in_person=10016 duplicates=48 suspected_travel=4 suppressed=2 excused=0 held=0 small=8 suspected_testing=1 suppressed_testing=0 travel_alerts=2 testing_alerts=1 alerts_written=3
+18:23:39 [consumer] NOTE nt022912ad94 card=C-225788 travel city=Miami 2035-10-14..2035-10-16
+18:23:42 [consumer] messages=11409 swipes=11376 in_person=10608 duplicates=52 suspected_travel=4 suppressed=2 excused=0 held=0 small=8 suspected_testing=1 suppressed_testing=0 travel_alerts=2 testing_alerts=1 alerts_written=3
+18:23:49 [consumer] NOTE ntf8e4e373ad card=C-452819 not travel
+18:23:51 [consumer] NOTE nta5101a491b card=C-377114 travel city=Miami 2035-10-14..2035-10-16
+18:23:52 [consumer] messages=12054 swipes=12019 in_person=11197 duplicates=55 suspected_travel=4 suppressed=2 excused=0 held=0 small=8 suspected_testing=1 suppressed_testing=0 travel_alerts=2 testing_alerts=1 alerts_written=3
+18:23:56 [consumer] SUSPECTED card_testing card=C-528461 txn=tx7932a13295cf event_time=2035-10-14T06:14:28.082Z tiny_swipes=5
+18:23:57 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T06:15:00.291Z"}
+18:24:02 [consumer] messages=12751 swipes=12716 in_person=11837 duplicates=56 suspected_travel=4 suppressed=2 excused=0 held=0 small=19 suspected_testing=5 suppressed_testing=3 travel_alerts=2 testing_alerts=2 alerts_written=4
+18:24:12 [consumer] messages=13423 swipes=13388 in_person=12456 duplicates=61 suspected_travel=4 suppressed=2 excused=0 held=0 small=21 suspected_testing=5 suppressed_testing=3 travel_alerts=2 testing_alerts=2 alerts_written=4
+18:24:13 [consumer] SUSPECTED card_testing card=C-731887 txn=tx808a31d20ed5 event_time=2035-10-14T06:24:54.460Z tiny_swipes=5
+18:24:13 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T06:25:12.909Z"}
+18:24:20 [consumer] NOTE ntdd7c92da50 card=C-379639 travel city=Miami 2035-10-14..2035-10-15
+18:24:21 [consumer] NOTE ntabf02a6986 card=C-270335 travel city=New York 2035-10-14..2035-10-20
+18:24:22 [consumer] messages=14114 swipes=14077 in_person=13091 duplicates=64 suspected_travel=4 suppressed=2 excused=0 held=0 small=25 suspected_testing=6 suppressed_testing=3 travel_alerts=2 testing_alerts=3 alerts_written=5
+18:24:27 [consumer] NOTE nta435f96500 card=C-278209 travel city=New York 2035-11-13..2035-11-13
+18:24:31 [consumer] NOTE nt4935a99cd0 card=C-438995 travel city=Phoenix 2035-10-13..2035-10-15
+18:24:32 [consumer] messages=14817 swipes=14778 in_person=13726 duplicates=70 suspected_travel=4 suppressed=2 excused=0 held=0 small=35 suspected_testing=6 suppressed_testing=3 travel_alerts=2 testing_alerts=3 alerts_written=5
+18:24:39 [consumer] NOTE ntd589a8f063 card=C-191692 travel city=Denver 2035-10-14..2035-10-16
+18:24:42 [consumer] messages=15575 swipes=15535 in_person=14431 duplicates=73 suspected_travel=4 suppressed=2 excused=0 held=0 small=54 suspected_testing=6 suppressed_testing=3 travel_alerts=2 testing_alerts=3 alerts_written=5
+18:24:44 [consumer] SUSPECTED impossible_travel card=C-777821 txn=tx639639f33faf event_time=2035-10-14T06:46:56.436Z speed=3,434 km/h
+18:24:44 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T06:47:09.644Z"}
+18:24:49 [consumer] SUSPECTED card_testing card=C-330887 txn=txe4c7f36b460a event_time=2035-10-14T06:50:13.221Z tiny_swipes=5
+18:24:52 [consumer] messages=16314 swipes=16274 in_person=15094 duplicates=75 suspected_travel=5 suppressed=2 excused=0 held=0 small=67 suspected_testing=7 suppressed_testing=3 travel_alerts=3 testing_alerts=4 alerts_written=7
+18:24:54 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T06:54:19.850Z"}
+18:24:59 [consumer] SUSPECTED card_testing card=C-847942 txn=txf42119363b9b event_time=2035-10-14T06:57:14.186Z tiny_swipes=5
+18:25:02 [consumer] messages=17066 swipes=17026 in_person=15786 duplicates=81 suspected_travel=5 suppressed=2 excused=0 held=0 small=78 suspected_testing=9 suppressed_testing=4 travel_alerts=3 testing_alerts=5 alerts_written=8
+18:25:02 [consumer] SUSPECTED impossible_travel card=C-646731 txn=tx21cfacabfad2 event_time=2035-10-14T06:59:49.119Z speed=3,419 km/h
+18:25:02 [consumer] SUSPECTED card_testing card=C-228745 txn=tx5528fdde3577 event_time=2035-10-14T06:51:21.718Z tiny_swipes=5
+18:25:05 [consumer] NOTE ntde2b059712 card=C-619432 travel city=Phoenix 2035-10-13..2035-10-15
+18:25:05 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T07:01:12.206Z"}
+18:25:12 [consumer] messages=17837 swipes=17796 in_person=16505 duplicates=84 suspected_travel=6 suppressed=2 excused=0 held=0 small=87 suspected_testing=11 suppressed_testing=5 travel_alerts=4 testing_alerts=6 alerts_written=10
+18:25:19 [consumer] SUSPECTED card_testing card=C-783502 txn=tx5f4bc86d7314 event_time=2035-10-14T07:07:31.066Z tiny_swipes=5
+18:25:19 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T07:07:47.837Z"}
+18:25:22 [consumer] SUSPECTED impossible_travel card=C-801089 txn=tx0ac6239dba42 event_time=2035-10-14T07:08:39.516Z speed=8,803 km/h
+18:25:22 [consumer] messages=18664 swipes=18623 in_person=17253 duplicates=87 suspected_travel=8 suppressed=3 excused=0 held=0 small=102 suspected_testing=13 suppressed_testing=6 travel_alerts=5 testing_alerts=7 alerts_written=12
+18:25:24 [consumer] SUSPECTED impossible_travel card=C-297518 txn=tx0a42b46f22fe event_time=2035-10-14T07:09:41.552Z speed=8,273 km/h
+18:25:29 [consumer] NOTE nt7275af6c10 card=C-914140 travel city=Seattle 2035-10-14..2035-10-16
+18:25:29 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T07:12:55.450Z"}
+18:25:32 [consumer] messages=19465 swipes=19423 in_person=17983 duplicates=89 suspected_travel=9 suppressed=3 excused=0 held=0 small=110 suspected_testing=13 suppressed_testing=6 travel_alerts=6 testing_alerts=7 alerts_written=13
+18:25:33 [consumer] NOTE ntbfe35ee851 card=C-532336 travel city=Chicago 2035-10-14..2035-10-16
+18:25:34 [consumer] SUSPECTED impossible_travel card=C-866005 txn=txaf4d38cbdbf5 event_time=2035-10-14T07:09:52.983Z speed=10,152 km/h
+18:25:40 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T07:17:59.639Z"}
+18:25:42 [consumer] messages=20290 swipes=20247 in_person=18741 duplicates=92 suspected_travel=10 suppressed=3 excused=0 held=0 small=124 suspected_testing=13 suppressed_testing=6 travel_alerts=7 testing_alerts=7 alerts_written=14
+18:25:46 [consumer] NOTE ntff7e3e82da card=C-975810 not travel
+18:25:49 [consumer] NOTE nt49bf35c0b6 card=C-406683 travel city=New York 2035-10-14..2035-10-16
+18:25:50 [consumer] SUSPECTED card_testing card=C-495758 txn=tx20ea1aa444af event_time=2035-10-14T07:22:36.345Z tiny_swipes=5
+18:25:51 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T07:23:07.847Z"}
+18:25:52 [consumer] messages=21135 swipes=21090 in_person=19501 duplicates=95 suspected_travel=11 suppressed=4 excused=0 held=0 small=150 suspected_testing=15 suppressed_testing=7 travel_alerts=7 testing_alerts=8 alerts_written=15
+18:25:59 [consumer] NOTE nt05a07a60c8 card=C-119981 travel city=Phoenix 2035-10-14..2035-10-18
+18:26:01 [consumer] SUSPECTED card_testing card=C-463294 txn=tx078704256acc event_time=2035-10-14T07:28:16.948Z tiny_swipes=5
+18:26:01 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T07:28:41.795Z"}
+18:26:02 [consumer] messages=22003 swipes=21957 in_person=20290 duplicates=99 suspected_travel=12 suppressed=5 excused=0 held=0 small=167 suspected_testing=16 suppressed_testing=7 travel_alerts=7 testing_alerts=9 alerts_written=16
+18:26:12 [consumer] messages=22879 swipes=22879 in_person=21140 duplicates=102 suspected_travel=12 suppressed=5 excused=0 held=0 small=183 suspected_testing=16 suppressed_testing=7 travel_alerts=7 testing_alerts=9 alerts_written=16
+18:26:22 [consumer] messages=23825 swipes=23779 in_person=21965 duplicates=105 suspected_travel=12 suppressed=5 excused=0 held=0 small=196 suspected_testing=16 suppressed_testing=7 travel_alerts=7 testing_alerts=9 alerts_written=16
+18:26:27 [consumer] SUSPECTED card_testing card=C-956348 txn=tx398766fca9d9 event_time=2035-10-14T07:43:03.071Z tiny_swipes=5
+18:26:27 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T07:43:20.339Z"}
+18:26:32 [consumer] messages=24740 swipes=24693 in_person=22791 duplicates=107 suspected_travel=13 suppressed=6 excused=0 held=0 small=212 suspected_testing=18 suppressed_testing=8 travel_alerts=7 testing_alerts=10 alerts_written=17
+18:26:35 [consumer] NOTE nt95654491e6 card=C-507207 travel city=Miami 2035-10-14..2035-10-20
+18:26:42 [consumer] messages=25686 swipes=25639 in_person=23658 duplicates=111 suspected_travel=13 suppressed=6 excused=0 held=0 small=230 suspected_testing=18 suppressed_testing=8 travel_alerts=7 testing_alerts=10 alerts_written=17
+18:26:46 [consumer] SUSPECTED impossible_travel card=C-594515 txn=txe5fa7648860f event_time=2035-10-14T07:52:51.443Z speed=5,387 km/h
+18:26:46 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T07:54:15.210Z"}
+18:26:52 [consumer] messages=26652 swipes=26605 in_person=24559 duplicates=115 suspected_travel=14 suppressed=6 excused=0 held=0 small=244 suspected_testing=18 suppressed_testing=8 travel_alerts=8 testing_alerts=10 alerts_written=18
+18:26:53 [consumer] NOTE nt3d0abbe8c1 card=C-576060 not travel
+18:26:56 [consumer] SUSPECTED impossible_travel card=C-453282 txn=txe0f33a343480 event_time=2035-10-14T07:59:40.672Z speed=8,480 km/h
+18:26:57 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T08:00:30.406Z"}
+18:27:01 [consumer] SUSPECTED impossible_travel card=C-495070 txn=tx892893c192f5 event_time=2035-10-14T08:02:26.015Z speed=5,514 km/h
+18:27:02 [consumer] messages=27637 swipes=27589 in_person=25471 duplicates=120 suspected_travel=17 suppressed=7 excused=0 held=0 small=260 suspected_testing=18 suppressed_testing=8 travel_alerts=10 testing_alerts=10 alerts_written=20
+18:27:04 [consumer] SUSPECTED impossible_travel card=C-860956 txn=tx0cd6ab4fa7a0 event_time=2035-10-14T08:03:59.966Z speed=9,818 km/h
+18:27:07 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T08:05:53.246Z"}
+18:27:12 [consumer] messages=28642 swipes=28594 in_person=26401 duplicates=125 suspected_travel=19 suppressed=8 excused=0 held=0 small=274 suspected_testing=18 suppressed_testing=8 travel_alerts=11 testing_alerts=10 alerts_written=21
+18:27:21 [consumer] NOTE nt0508469573 card=C-571838 travel city=Houston 2035-10-14..2035-10-17
+18:27:22 [consumer] messages=29668 swipes=29674 in_person=27397 duplicates=130 suspected_travel=19 suppressed=8 excused=0 held=0 small=286 suspected_testing=18 suppressed_testing=8 travel_alerts=11 testing_alerts=10 alerts_written=21
+18:27:27 [consumer] SUSPECTED impossible_travel card=C-264620 txn=tx5fc821bffe05 event_time=2035-10-14T08:16:00.296Z speed=3,398 km/h
+18:27:27 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T08:16:21.082Z"}
+18:27:27 [consumer] NOTE nt1d202bfd00 card=C-264390 travel city=Houston 2035-10-14..2035-10-15
+18:27:30 [consumer] SUSPECTED impossible_travel card=C-768284 txn=tx6825a9c6cb7c event_time=2035-10-14T08:16:22.452Z speed=9,547 km/h
+18:27:30 [consumer] SUSPECTED card_testing card=C-954330 txn=tx0bac9f95fb2a event_time=2035-10-14T08:17:57.085Z tiny_swipes=5
+18:27:32 [consumer] messages=30774 swipes=30724 in_person=28349 duplicates=134 suspected_travel=22 suppressed=9 excused=0 held=0 small=308 suspected_testing=19 suppressed_testing=8 travel_alerts=13 testing_alerts=11 alerts_written=24
+18:27:37 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T08:21:48.419Z"}
+18:27:38 [consumer] NOTE nt181eaecdba card=C-319790 travel city=Los Angeles 2035-10-12..2035-10-20
+18:27:40 [consumer] SUSPECTED card_testing card=C-029584 txn=txf2aea0746c62 event_time=2035-10-14T08:23:01.960Z tiny_swipes=5
+18:27:42 [consumer] messages=31845 swipes=31794 in_person=29321 duplicates=139 suspected_travel=22 suppressed=9 excused=0 held=0 small=328 suspected_testing=23 suppressed_testing=11 travel_alerts=13 testing_alerts=12 alerts_written=25
+18:27:48 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T08:27:32.205Z"}
+18:27:52 [consumer] NOTE nt60b29252f0 card=C-802777 travel city=Houston 2035-10-12..2035-10-18
+18:27:52 [consumer] SUSPECTED impossible_travel card=C-108030 txn=txf93beecc5c68 event_time=2035-10-14T08:29:50.960Z speed=3,677 km/h
+18:27:52 [consumer] messages=32942 swipes=32890 in_person=30320 duplicates=146 suspected_travel=23 suppressed=9 excused=0 held=0 small=348 suspected_testing=23 suppressed_testing=11 travel_alerts=14 testing_alerts=12 alerts_written=26
+18:27:53 [consumer] SUSPECTED impossible_travel card=C-671811 txn=txfc19b70b7663 event_time=2035-10-14T08:30:04.676Z speed=11,233 km/h
+18:27:55 [consumer] NOTE nt9c667b41c6 card=C-778908 travel city=Los Angeles 2035-10-12..2035-10-19
+18:27:58 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T08:33:29.793Z"}
+18:28:02 [consumer] messages=34068 swipes=34015 in_person=31351 duplicates=149 suspected_travel=24 suppressed=9 excused=0 held=0 small=357 suspected_testing=23 suppressed_testing=11 travel_alerts=15 testing_alerts=12 alerts_written=27
+18:28:05 [consumer] SUSPECTED card_testing card=C-679599 txn=txf595e518cba5 event_time=2035-10-14T08:37:40.510Z tiny_swipes=5
+18:28:09 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T08:40:02.548Z"}
+18:28:10 [consumer] NOTE ntd283020fbc card=C-282138 travel city=Phoenix 2035-10-12..2035-10-20
+18:28:12 [consumer] SUSPECTED impossible_travel card=C-343150 txn=tx07eca9939468 event_time=2035-10-14T08:41:47.921Z speed=11,427 km/h
+18:28:12 [consumer] messages=35208 swipes=35154 in_person=32387 duplicates=160 suspected_travel=26 suppressed=10 excused=0 held=0 small=376 suspected_testing=24 suppressed_testing=11 travel_alerts=16 testing_alerts=13 alerts_written=29
+18:28:19 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T08:45:57.219Z"}
+18:28:22 [consumer] messages=36399 swipes=36345 in_person=33499 duplicates=168 suspected_travel=28 suppressed=12 excused=0 held=0 small=380 suspected_testing=24 suppressed_testing=11 travel_alerts=16 testing_alerts=13 alerts_written=29
+18:28:24 [consumer] SUSPECTED impossible_travel card=C-971098 txn=tx9019b00d40a7 event_time=2035-10-14T08:48:59.152Z speed=7,899 km/h
+18:28:29 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T08:52:15.769Z"}
+18:28:32 [consumer] messages=37596 swipes=37542 in_person=34591 duplicates=173 suspected_travel=30 suppressed=13 excused=0 held=0 small=388 suspected_testing=24 suppressed_testing=11 travel_alerts=17 testing_alerts=13 alerts_written=30
+18:28:41 [consumer] EXCUSED impossible_travel card=C-044910 txn=tx07c6b10c8133 event_time=2035-10-14T09:00:21.944Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:28:41 [consumer] EXCUSED impossible_travel card=C-225788 txn=tx1ff132cbc4f9 event_time=2035-10-14T09:00:21.877Z note=nt022912ad94 city=Miami 2035-10-14..2035-10-16
+18:28:42 [consumer] messages=38830 swipes=38776 in_person=35722 duplicates=177 suspected_travel=32 suppressed=15 excused=2 held=0 small=401 suspected_testing=24 suppressed_testing=11 travel_alerts=17 testing_alerts=13 alerts_written=30
+18:28:45 [consumer] EXCUSED impossible_travel card=C-833123 txn=tx90f664f5a2dd event_time=2035-10-14T09:02:37.526Z note=nt6badc9eaa7 city=Houston 2035-10-14..2035-10-16
+18:28:48 [consumer] SUSPECTED impossible_travel card=C-278209 txn=tx93aa4193a14b event_time=2035-10-14T09:05:07.859Z speed=5,994 km/h
+18:28:48 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T09:05:31.703Z"}
+18:28:51 [consumer] EXCUSED impossible_travel card=C-462299 txn=tx87bdd5c52868 event_time=2035-10-14T09:06:53.900Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:28:52 [consumer] messages=40086 swipes=40032 in_person=36885 duplicates=182 suspected_travel=34 suppressed=16 excused=4 held=0 small=410 suspected_testing=24 suppressed_testing=11 travel_alerts=18 testing_alerts=13 alerts_written=31
+18:28:54 [consumer] EXCUSED impossible_travel card=C-044910 txn=txc7119210eb92 event_time=2035-10-14T09:08:54.813Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:28:57 [consumer] NOTE nt5e38618534 card=C-050627 travel city=Chicago 2035-10-14..2035-10-15
+18:28:57 [consumer] EXCUSED impossible_travel card=C-225788 txn=tx4c379cc09220 event_time=2035-10-14T09:11:36.239Z note=nt022912ad94 city=Miami 2035-10-14..2035-10-16
+18:28:59 [consumer] NOTE ntf0df57d651 card=C-602527 travel city=Mexico City 2035-10-12..2035-10-18
+18:29:01 [consumer] SUSPECTED card_testing card=C-282841 txn=txd9f835eee395 event_time=2035-10-14T09:14:28.881Z tiny_swipes=5
+18:29:01 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T09:14:43.168Z"}
+18:29:02 [consumer] EXCUSED impossible_travel card=C-833123 txn=tx2ea9c8dbc48e event_time=2035-10-14T09:14:59.970Z note=nt6badc9eaa7 city=Houston 2035-10-14..2035-10-16
+18:29:02 [consumer] EXCUSED impossible_travel card=C-462299 txn=txde4edd8f320b event_time=2035-10-14T09:14:42.285Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:29:02 [consumer] messages=41360 swipes=41303 in_person=38050 duplicates=185 suspected_travel=34 suppressed=16 excused=8 held=0 small=417 suspected_testing=26 suppressed_testing=12 travel_alerts=18 testing_alerts=14 alerts_written=32
+18:29:03 [consumer] NOTE ntb9c56842a1 card=C-407367 travel city=Los Angeles 2035-10-13..2035-10-19
+18:29:05 [consumer] SUSPECTED impossible_travel card=C-766454 txn=txbe0a9bd66886 event_time=2035-10-14T09:16:45.947Z speed=8,079 km/h
+18:29:06 [consumer] EXCUSED impossible_travel card=C-914140 txn=tx9c49cec123a0 event_time=2035-10-14T09:17:20.314Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:29:09 [consumer] SUSPECTED impossible_travel card=C-872193 txn=txc663fb8f4833 event_time=2035-10-14T09:20:22.957Z speed=9,069 km/h
+18:29:10 [consumer] NOTE nt25be70a007 card=C-602190 travel city=Denver 2035-10-14..2035-10-14
+18:29:12 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T09:22:37.779Z"}
+18:29:12 [consumer] messages=42672 swipes=42613 in_person=39226 duplicates=195 suspected_travel=36 suppressed=16 excused=9 held=0 small=430 suspected_testing=27 suppressed_testing=13 travel_alerts=20 testing_alerts=14 alerts_written=34
+18:29:12 [consumer] SUSPECTED card_testing card=C-939728 txn=tx4003bfbf1d82 event_time=2035-10-14T09:22:44.331Z tiny_swipes=5
+18:29:13 [consumer] NOTE nta8e82743d5 card=C-859147 travel city=Los Angeles 2035-11-18..2035-11-18
+18:29:15 [consumer] SUSPECTED card_testing card=C-854614 txn=tx0cf943f701ce event_time=2035-10-14T09:24:34.282Z tiny_swipes=5
+18:29:17 [consumer] EXCUSED impossible_travel card=C-044910 txn=tx156cedc50488 event_time=2035-10-14T09:26:18.613Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:29:18 [consumer] EXCUSED impossible_travel card=C-191692 txn=txf632a3cede4e event_time=2035-10-14T09:26:26.005Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:29:19 [consumer] SUSPECTED impossible_travel card=C-798861 txn=txcb8e7c6e0abc event_time=2035-10-14T09:22:55.604Z speed=8,071 km/h
+18:29:19 [consumer] SUSPECTED impossible_travel card=C-157336 txn=txf84c294f3236 event_time=2035-10-14T09:24:13.317Z speed=6,433 km/h
+18:29:20 [consumer] EXCUSED impossible_travel card=C-914140 txn=tx6e2054954058 event_time=2035-10-14T09:28:32.837Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:29:22 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T09:30:35.639Z"}
+18:29:22 [consumer] messages=44006 swipes=43947 in_person=40448 duplicates=201 suspected_travel=38 suppressed=16 excused=12 held=0 small=435 suspected_testing=31 suppressed_testing=15 travel_alerts=22 testing_alerts=16 alerts_written=38
+18:29:24 [consumer] NOTE nt8bdb54a398 card=C-782818 travel city=Boston 2035-10-14..2035-10-16
+18:29:24 [consumer] EXCUSED impossible_travel card=C-337590 txn=tx4be183c5649e event_time=2035-10-14T09:32:01.228Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:29:27 [consumer] EXCUSED impossible_travel card=C-044910 txn=txb71a699b147a event_time=2035-10-14T09:33:32.391Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:29:27 [consumer] EXCUSED impossible_travel card=C-191692 txn=tx4641990dc15c event_time=2035-10-14T09:33:46.606Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:29:30 [consumer] EXCUSED impossible_travel card=C-220226 txn=tx301eb4e966f7 event_time=2035-10-14T09:36:16.138Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:29:32 [consumer] NOTE nt5263b6b268 card=C-758001 travel city=Miami 2035-10-14..2035-10-15
+18:29:32 [consumer] messages=45452 swipes=45391 in_person=41766 duplicates=213 suspected_travel=38 suppressed=16 excused=16 held=0 small=441 suspected_testing=32 suppressed_testing=16 travel_alerts=22 testing_alerts=16 alerts_written=38
+18:29:33 [consumer] SUSPECTED card_testing card=C-926641 txn=txadfc8dc2f1c8 event_time=2035-10-14T09:38:55.094Z tiny_swipes=5
+18:29:33 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T09:39:17.704Z"}
+18:29:34 [consumer] EXCUSED impossible_travel card=C-225788 txn=tx6614af163394 event_time=2035-10-14T09:39:11.031Z note=nt022912ad94 city=Miami 2035-10-14..2035-10-16
+18:29:34 [consumer] EXCUSED impossible_travel card=C-337590 txn=tx68a774cabe4f event_time=2035-10-14T09:39:50.069Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:29:39 [consumer] NOTE ntd62c64f396 card=C-184732 travel city=Miami 2035-10-14..2035-10-19
+18:29:42 [consumer] EXCUSED impossible_travel card=C-833123 txn=tx64065e1d8112 event_time=2035-10-14T09:45:51.983Z note=nt6badc9eaa7 city=Houston 2035-10-14..2035-10-16
+18:29:42 [consumer] messages=46846 swipes=46783 in_person=43036 duplicates=223 suspected_travel=38 suppressed=16 excused=19 held=0 small=446 suspected_testing=33 suppressed_testing=16 travel_alerts=22 testing_alerts=17 alerts_written=39
+18:29:43 [consumer] NOTE nt37a5366a44 card=C-974829 travel city=Los Angeles 2035-11-18..2035-11-18
+18:29:46 [consumer] NOTE nt3281e7ad91 card=C-550529 not travel
+18:29:46 [consumer] EXCUSED impossible_travel card=C-220226 txn=tx6d96c1723ac1 event_time=2035-10-14T09:49:19.417Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:29:50 [consumer] SUSPECTED card_testing card=C-974054 txn=txba18b7d5a590 event_time=2035-10-14T09:48:35.825Z tiny_swipes=5
+18:29:50 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T09:52:26.984Z"}
+18:29:52 [consumer] EXCUSED impossible_travel card=C-438995 txn=txf8c20c97f9bb event_time=2035-10-14T09:53:18.446Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:29:52 [consumer] messages=48276 swipes=48212 in_person=44352 duplicates=233 suspected_travel=40 suppressed=18 excused=21 held=0 small=453 suspected_testing=34 suppressed_testing=16 travel_alerts=22 testing_alerts=18 alerts_written=40
+18:29:54 [consumer] NOTE nt3009aa39cb card=C-230951 travel city=Houston 2035-10-14..2035-10-19
+18:29:57 [consumer] NOTE nt175b6706fb card=C-320540 travel city=Mexico City 2035-10-12..2035-10-18
+18:29:57 [consumer] SUSPECTED card_testing card=C-309325 txn=txa7a1e5cceca3 event_time=2035-10-14T09:57:55.894Z tiny_swipes=5
+18:29:58 [consumer] NOTE nt73e172c0c8 card=C-332990 travel city=Mexico City 2035-10-12..2035-10-15
+18:29:59 [consumer] EXCUSED impossible_travel card=C-438995 txn=txf11332d4281b event_time=2035-10-14T09:59:31.861Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:29:59 [consumer] EXCUSED impossible_travel card=C-407367 txn=txbab80cab441d event_time=2035-10-14T09:59:37.616Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:30:00 [consumer] EXCUSED impossible_travel card=C-377114 txn=txf9b9e7d8781c event_time=2035-10-14T10:00:16.205Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:30:00 [consumer] EXCUSED impossible_travel card=C-438995 txn=txf8c20c97f9bb event_time=2035-10-14T09:53:18.446Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:30:01 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T10:01:15.337Z"}
+18:30:02 [consumer] messages=49741 swipes=49674 in_person=45692 duplicates=243 suspected_travel=40 suppressed=18 excused=25 held=0 small=462 suspected_testing=37 suppressed_testing=18 travel_alerts=22 testing_alerts=19 alerts_written=41
+18:30:04 [consumer] EXCUSED impossible_travel card=C-833123 txn=tx222da19e43b1 event_time=2035-10-14T10:04:07.026Z note=nt6badc9eaa7 city=Houston 2035-10-14..2035-10-16
+18:30:05 [consumer] NOTE ntf1c9781e40 card=C-867161 travel city=Los Angeles 2035-10-12..2035-10-20
+18:30:06 [consumer] NOTE nt31e9ac1fe5 card=C-356091 travel city=Miami 2035-10-14..2035-10-16
+18:30:08 [consumer] NOTE nte75d54a477 card=C-160755 travel city=Montreal 2035-10-14..2035-10-14
+18:30:09 [consumer] EXCUSED impossible_travel card=C-377114 txn=tx2305892c8a9a event_time=2035-10-14T10:07:23.754Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:30:12 [consumer] NOTE nta0b8ce1c69 card=C-187291 travel city=Montreal 2035-11-18..2035-11-18
+18:30:12 [consumer] messages=51239 swipes=51168 in_person=47080 duplicates=248 suspected_travel=40 suppressed=18 excused=27 held=0 small=464 suspected_testing=38 suppressed_testing=19 travel_alerts=22 testing_alerts=19 alerts_written=41
+18:30:13 [consumer] EXCUSED impossible_travel card=C-914140 txn=txcf5d29ed19f5 event_time=2035-10-14T10:11:42.380Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:30:14 [consumer] NOTE nteb295f47c9 card=C-934133 travel city=Montreal 2035-10-12..2035-10-19
+18:30:15 [consumer] NOTE nt4b5ea7a175 card=C-289011 travel city=Chicago 2035-10-14..2035-10-17
+18:30:18 [consumer] SUSPECTED impossible_travel card=C-102449 txn=txbabdad113dca event_time=2035-10-14T10:16:30.272Z speed=11,306 km/h
+18:30:19 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T10:17:05.425Z"}
+18:30:22 [consumer] EXCUSED impossible_travel card=C-914140 txn=tx46acb24be0c7 event_time=2035-10-14T10:19:27.635Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:30:22 [consumer] messages=52764 swipes=52690 in_person=48475 duplicates=255 suspected_travel=41 suppressed=18 excused=29 held=0 small=465 suspected_testing=38 suppressed_testing=19 travel_alerts=23 testing_alerts=19 alerts_written=42
+18:30:23 [consumer] EXCUSED impossible_travel card=C-758001 txn=txfd5f6652fe53 event_time=2035-10-14T10:20:24.907Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:30:23 [consumer] NOTE ntb8f928d3c3 card=C-756587 travel city=London 2035-10-13..2035-10-19
+18:30:23 [consumer] EXCUSED impossible_travel card=C-833123 txn=txedbc84ea4ca5 event_time=2035-10-14T10:21:02.573Z note=nt6badc9eaa7 city=Houston 2035-10-14..2035-10-16
+18:30:25 [consumer] NOTE nt5fa1dbe4c5 card=C-581791 travel city=Mexico City 2035-10-14..2035-10-15
+18:30:25 [consumer] EXCUSED impossible_travel card=C-407367 txn=tx6b4a002095eb event_time=2035-10-14T10:09:39.544Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:30:30 [consumer] EXCUSED impossible_travel card=C-462299 txn=tx0ebd9e0fdb63 event_time=2035-10-14T10:26:30.688Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:30:30 [consumer] EXCUSED impossible_travel card=C-332990 txn=tx55bca24735a5 event_time=2035-10-14T10:26:49.297Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:30:32 [consumer] messages=54354 swipes=54279 in_person=49906 duplicates=269 suspected_travel=42 suppressed=19 excused=34 held=0 small=470 suspected_testing=38 suppressed_testing=19 travel_alerts=23 testing_alerts=19 alerts_written=42
+18:30:33 [consumer] EXCUSED impossible_travel card=C-220226 txn=txf5e687940df0 event_time=2035-10-14T10:29:58.931Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:30:36 [consumer] SUSPECTED card_testing card=C-941631 txn=txf4c68728f397 event_time=2035-10-14T10:32:44.891Z tiny_swipes=5
+18:30:36 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T10:33:17.946Z"}
+18:30:37 [consumer] EXCUSED impossible_travel card=C-758001 txn=tx1a79c3b8a331 event_time=2035-10-14T10:33:24.185Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:30:37 [consumer] EXCUSED impossible_travel card=C-462299 txn=tx24b8e2bfe784 event_time=2035-10-14T10:33:54.046Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:30:39 [consumer] EXCUSED impossible_travel card=C-332990 txn=tx5528a3e9576a event_time=2035-10-14T10:35:28.471Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:30:40 [consumer] SUSPECTED impossible_travel card=C-250121 txn=tx24d93225d0fe event_time=2035-10-14T10:36:05.709Z speed=3,932 km/h
+18:30:41 [consumer] SUSPECTED card_testing card=C-259912 txn=tx082c88ef67e2 event_time=2035-10-14T10:37:00.829Z tiny_swipes=5
+18:30:42 [consumer] EXCUSED impossible_travel card=C-044910 txn=tx13bebcc5c3b6 event_time=2035-10-14T10:38:13.944Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:30:42 [consumer] messages=55962 swipes=55887 in_person=51380 duplicates=278 suspected_travel=44 suppressed=20 excused=39 held=0 small=476 suspected_testing=40 suppressed_testing=19 travel_alerts=24 testing_alerts=21 alerts_written=45
+18:30:45 [consumer] SUSPECTED impossible_travel card=C-981606 txn=tx09e7fb0626f5 event_time=2035-10-14T10:41:18.997Z speed=5,236 km/h
+18:30:45 [consumer] NOTE ntd7cafb61b0 card=C-495297 not travel
+18:30:46 [consumer] EXCUSED impossible_travel card=C-191692 txn=tx099ddd76b1dc event_time=2035-10-14T10:42:00.153Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:30:47 [consumer] EXCUSED impossible_travel card=C-407367 txn=txc517df4995a5 event_time=2035-10-14T10:42:28.795Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:30:47 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T10:42:58.912Z"}
+18:30:47 [consumer] SUSPECTED impossible_travel card=C-879811 txn=tx98f17f0b024d event_time=2035-10-14T10:42:56.487Z speed=10,204 km/h
+18:30:48 [consumer] SUSPECTED impossible_travel card=C-270089 txn=tx5ec6d11adc06 event_time=2035-10-14T10:44:01.207Z speed=11,113 km/h
+18:30:49 [consumer] EXCUSED impossible_travel card=C-044910 txn=tx66968b1d8dd2 event_time=2035-10-14T10:44:52.786Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:30:50 [consumer] SUSPECTED card_testing card=C-478532 txn=tx0ef5b063f4ce event_time=2035-10-14T10:46:03.760Z tiny_swipes=5
+18:30:52 [consumer] messages=57516 swipes=57529 in_person=52889 duplicates=286 suspected_travel=47 suppressed=20 excused=42 held=0 small=484 suspected_testing=43 suppressed_testing=21 travel_alerts=27 testing_alerts=22 alerts_written=49
+18:30:53 [consumer] EXCUSED impossible_travel card=C-407367 txn=txedbbcce9d53b event_time=2035-10-14T10:49:06.646Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:30:53 [consumer] SUSPECTED impossible_travel card=C-269711 txn=tx4e43ffd6dc07 event_time=2035-10-14T10:49:42.129Z speed=9,835 km/h
+18:30:54 [consumer] NOTE nt01b4242e06 card=C-226335 not travel
+18:30:55 [consumer] EXCUSED impossible_travel card=C-758001 txn=tx1444f6638861 event_time=2035-10-14T10:50:40.875Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:30:57 [consumer] EXCUSED impossible_travel card=C-438995 txn=txf53ed642090b event_time=2035-10-14T10:52:08.969Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:30:57 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T10:53:07.079Z"}
+18:31:00 [consumer] EXCUSED impossible_travel card=C-758001 txn=tx8ee5994553b2 event_time=2035-10-14T10:55:40.045Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:31:02 [consumer] messages=59199 swipes=59122 in_person=54348 duplicates=295 suspected_travel=49 suppressed=21 excused=46 held=0 small=486 suspected_testing=43 suppressed_testing=21 travel_alerts=28 testing_alerts=22 alerts_written=50
+18:31:02 [consumer] EXCUSED impossible_travel card=C-337590 txn=tx95e8318263e9 event_time=2035-10-14T10:57:48.208Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:31:02 [consumer] EXCUSED impossible_travel card=C-438995 txn=tx7bc7d1142283 event_time=2035-10-14T10:58:15.788Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:31:04 [consumer] SUSPECTED card_testing card=C-176931 txn=txef3340bd4373 event_time=2035-10-14T10:59:17.805Z tiny_swipes=5
+18:31:07 [consumer] NOTE nt40c53f6bc2 card=C-475250 not travel
+18:31:07 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T11:02:30.554Z"}
+18:31:07 [consumer] EXCUSED impossible_travel card=C-191692 txn=tx7e7a276e9e83 event_time=2035-10-14T11:02:20.678Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:31:09 [consumer] SUSPECTED card_testing card=C-166677 txn=tx35b9dc454add event_time=2035-10-14T11:03:24.106Z tiny_swipes=5
+18:31:10 [consumer] EXCUSED impossible_travel card=C-332990 txn=tx28788c3aa9f3 event_time=2035-10-14T11:05:02.694Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:31:11 [consumer] EXCUSED impossible_travel card=C-220226 txn=txd8b8a7e15beb event_time=2035-10-14T11:05:22.400Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:31:12 [consumer] EXCUSED impossible_travel card=C-833123 txn=tx5d5448205263 event_time=2035-10-14T11:06:41.793Z note=nt6badc9eaa7 city=Houston 2035-10-14..2035-10-16
+18:31:12 [consumer] messages=60903 swipes=60825 in_person=55915 duplicates=305 suspected_travel=49 suppressed=21 excused=52 held=0 small=502 suspected_testing=47 suppressed_testing=23 travel_alerts=28 testing_alerts=24 alerts_written=52
+18:31:13 [consumer] SUSPECTED card_testing card=C-024538 txn=tx0071d172e316 event_time=2035-10-14T11:07:08.280Z tiny_swipes=5
+18:31:15 [consumer] NOTE nt8ec1fff266 card=C-723042 travel city=Mexico City 2035-11-23..2035-11-23
+18:31:17 [consumer] SUSPECTED impossible_travel card=C-525082 txn=tx06b847649223 event_time=2035-10-14T11:11:24.084Z speed=8,220 km/h
+18:31:17 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T11:11:40.540Z"}
+18:31:18 [consumer] SUSPECTED impossible_travel card=C-684195 txn=tx1d0a73529b29 event_time=2035-10-14T11:11:44.584Z speed=3,122 km/h
+18:31:20 [consumer] EXCUSED impossible_travel card=C-802777 txn=tx0cd2c9ffd44b event_time=2035-10-14T11:13:28.201Z note=nt60b29252f0 city=Houston 2035-10-12..2035-10-18
+18:31:20 [consumer] EXCUSED impossible_travel card=C-407367 txn=tx4ae3f11a9f7e event_time=2035-10-14T11:13:30.257Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:31:21 [consumer] EXCUSED impossible_travel card=C-704020 txn=tx784b7a2b4646 event_time=2035-10-14T11:14:52.715Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:31:22 [consumer] EXCUSED impossible_travel card=C-377114 txn=txf76cebfdd999 event_time=2035-10-14T11:15:34.121Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:31:22 [consumer] messages=62653 swipes=62574 in_person=57516 duplicates=314 suspected_travel=51 suppressed=21 excused=56 held=0 small=509 suspected_testing=51 suppressed_testing=26 travel_alerts=30 testing_alerts=25 alerts_written=55
+18:31:22 [consumer] EXCUSED impossible_travel card=C-337590 txn=tx85d7b6b87202 event_time=2035-10-14T11:16:18.813Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:31:23 [consumer] EXCUSED impossible_travel card=C-462299 txn=txaabe86d71671 event_time=2035-10-14T11:16:25.256Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:31:26 [consumer] SUSPECTED card_testing card=C-632385 txn=tx74133daaf0c0 event_time=2035-10-14T11:19:24.129Z tiny_swipes=5
+18:31:27 [consumer] EXCUSED impossible_travel card=C-220226 txn=txb55881a1a6f3 event_time=2035-10-14T11:19:58.386Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:31:28 [consumer] EXCUSED impossible_travel card=C-802777 txn=tx5f504824089e event_time=2035-10-14T11:21:18.668Z note=nt60b29252f0 city=Houston 2035-10-12..2035-10-18
+18:31:28 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T11:21:28.582Z"}
+18:31:30 [consumer] EXCUSED impossible_travel card=C-377114 txn=txbbecbc413eef event_time=2035-10-14T11:23:13.649Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:31:31 [consumer] EXCUSED impossible_travel card=C-704020 txn=tx4851fb1d7182 event_time=2035-10-14T11:24:26.165Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:31:32 [consumer] SUSPECTED impossible_travel card=C-531515 txn=txb74573d7108c event_time=2035-10-14T11:25:12.536Z speed=10,348 km/h
+18:31:32 [consumer] messages=64434 swipes=64355 in_person=59143 duplicates=324 suspected_travel=55 suppressed=24 excused=62 held=0 small=515 suspected_testing=55 suppressed_testing=29 travel_alerts=31 testing_alerts=26 alerts_written=57
+18:31:34 [consumer] EXCUSED impossible_travel card=C-914140 txn=tx2a1db6ac336b event_time=2035-10-14T11:26:34.444Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:31:35 [consumer] EXCUSED impossible_travel card=C-407367 txn=tx56be1824a48d event_time=2035-10-14T11:28:21.548Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:31:36 [consumer] SUSPECTED impossible_travel card=C-404292 txn=tx6791f7dfde54 event_time=2035-10-14T11:29:02.431Z speed=10,699 km/h
+18:31:37 [consumer] EXCUSED impossible_travel card=C-044910 txn=txcaa4507a34d0 event_time=2035-10-14T11:30:06.897Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:31:38 [consumer] EXCUSED impossible_travel card=C-225788 txn=tx698487f1239c event_time=2035-10-14T11:30:43.301Z note=nt022912ad94 city=Miami 2035-10-14..2035-10-16
+18:31:39 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T11:31:55.693Z"}
+18:31:40 [consumer] EXCUSED impossible_travel card=C-619432 txn=txb198a2c0d5d1 event_time=2035-10-14T11:33:17.624Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:31:40 [consumer] EXCUSED impossible_travel card=C-184732 txn=tx785446a2530a event_time=2035-10-14T11:33:07.914Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:31:42 [consumer] messages=66270 swipes=66191 in_person=60814 duplicates=335 suspected_travel=58 suppressed=26 excused=68 held=0 small=523 suspected_testing=55 suppressed_testing=29 travel_alerts=32 testing_alerts=26 alerts_written=58
+18:31:43 [consumer] SUSPECTED card_testing card=C-329037 txn=tx7882c62d14cb event_time=2035-10-14T11:35:53.248Z tiny_swipes=5
+18:31:44 [consumer] EXCUSED impossible_travel card=C-462299 txn=tx3bb847d943de event_time=2035-10-14T11:36:42.234Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:31:45 [consumer] EXCUSED impossible_travel card=C-407367 txn=tx8eb61dbc2312 event_time=2035-10-14T11:37:41.146Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:31:46 [consumer] EXCUSED impossible_travel card=C-220226 txn=tx6536d4e57b9a event_time=2035-10-14T11:38:20.558Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:31:47 [consumer] EXCUSED impossible_travel card=C-934133 txn=tx8eccd43b5891 event_time=2035-10-14T11:39:07.268Z note=nteb295f47c9 city=Montreal 2035-10-12..2035-10-19
+18:31:48 [consumer] EXCUSED impossible_travel card=C-802777 txn=tx9816bbd406f1 event_time=2035-10-14T11:40:19.881Z note=nt60b29252f0 city=Houston 2035-10-12..2035-10-18
+18:31:48 [consumer] SUSPECTED card_testing card=C-380529 txn=tx48c06f7c4f31 event_time=2035-10-14T11:40:21.087Z tiny_swipes=5
+18:31:48 [consumer] EXCUSED impossible_travel card=C-191692 txn=tx3194c6a15c45 event_time=2035-10-14T11:40:40.334Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:31:48 [consumer] EXCUSED impossible_travel card=C-184732 txn=tx12a5eecc5d5d event_time=2035-10-14T11:40:45.134Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:31:49 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T11:42:04.288Z"}
+18:31:49 [consumer] EXCUSED impossible_travel card=C-332990 txn=tx0c3baef13823 event_time=2035-10-14T11:41:59.956Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:31:50 [consumer] SUSPECTED impossible_travel card=C-285824 txn=tx6576189e6340 event_time=2035-10-14T11:33:37.330Z speed=3,053 km/h
+18:31:52 [consumer] EXCUSED impossible_travel card=C-619432 txn=tx9e9f028e5a5c event_time=2035-10-14T11:44:18.114Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:31:52 [consumer] EXCUSED impossible_travel card=C-044910 txn=txe48720a1c8fa event_time=2035-10-14T11:44:50.724Z note=nte58ab285c9 city=Houston 2035-10-13..2035-10-18
+18:31:52 [consumer] messages=68145 swipes=68066 in_person=62532 duplicates=345 suspected_travel=61 suppressed=28 excused=78 held=0 small=527 suspected_testing=58 suppressed_testing=30 travel_alerts=33 testing_alerts=28 alerts_written=61
+18:31:53 [consumer] EXCUSED impossible_travel card=C-438995 txn=tx411c1a694435 event_time=2035-10-14T11:45:12.997Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:31:53 [consumer] EXCUSED impossible_travel card=C-407367 txn=txafec632971ad event_time=2035-10-14T11:44:53.759Z note=ntb9c56842a1 city=Los Angeles 2035-10-13..2035-10-19
+18:31:55 [consumer] EXCUSED impossible_travel card=C-914140 txn=tx0c245522bedd event_time=2035-10-14T11:47:06.958Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:31:56 [consumer] EXCUSED impossible_travel card=C-704020 txn=txac9ccbe7f228 event_time=2035-10-14T11:48:05.674Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:31:56 [consumer] SUSPECTED impossible_travel card=C-463584 txn=tx34d5fbb49d10 event_time=2035-10-14T11:48:35.325Z speed=6,062 km/h
+18:31:59 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T11:51:55.472Z"}
+18:31:59 [consumer] EXCUSED impossible_travel card=C-934133 txn=txd1722b55d3f6 event_time=2035-10-14T11:51:52.409Z note=nteb295f47c9 city=Montreal 2035-10-12..2035-10-19
+18:32:02 [consumer] messages=70059 swipes=69980 in_person=64289 duplicates=355 suspected_travel=62 suppressed=28 excused=83 held=0 small=551 suspected_testing=58 suppressed_testing=30 travel_alerts=34 testing_alerts=28 alerts_written=62
+18:32:03 [consumer] SUSPECTED impossible_travel card=C-430071 txn=tx76eb69f7906b event_time=2035-10-14T11:54:46.749Z speed=8,481 km/h
+18:32:03 [consumer] SUSPECTED impossible_travel card=C-785209 txn=txa8e1dbe8ea88 event_time=2035-10-14T11:55:03.654Z speed=3,134 km/h
+18:32:04 [consumer] EXCUSED impossible_travel card=C-220226 txn=tx5b42b6787a7a event_time=2035-10-14T11:56:02.562Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:32:05 [consumer] EXCUSED impossible_travel card=C-438995 txn=tx379babeaeb5d event_time=2035-10-14T11:56:47.081Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:32:05 [consumer] EXCUSED impossible_travel card=C-758001 txn=tx931a395bdcea event_time=2035-10-14T11:57:21.731Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:32:06 [consumer] NOTE nt64979a9442 card=C-603974 travel city=Phoenix 2035-10-28..2035-11-03
+18:32:08 [consumer] EXCUSED impossible_travel card=C-191692 txn=txe420d20a06b3 event_time=2035-10-14T12:00:47.103Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:32:09 [consumer] EXCUSED impossible_travel card=C-220226 txn=tx8a8667b3b1ed event_time=2035-10-14T12:01:07.724Z note=nt032a5c7854 city=Los Angeles 2035-10-14..2035-10-18
+18:32:10 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T12:01:58.230Z"}
+18:32:12 [consumer] EXCUSED impossible_travel card=C-337590 txn=txdfaaa698b3e3 event_time=2035-10-14T12:03:10.674Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:32:12 [consumer] EXCUSED impossible_travel card=C-704020 txn=txa661907fcb51 event_time=2035-10-14T12:03:32.908Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:32:12 [consumer] messages=72016 swipes=71936 in_person=66067 duplicates=370 suspected_travel=64 suppressed=28 excused=90 held=0 small=581 suspected_testing=58 suppressed_testing=30 travel_alerts=36 testing_alerts=28 alerts_written=64
+18:32:13 [consumer] EXCUSED impossible_travel card=C-184732 txn=txf069b9f8797a event_time=2035-10-14T12:04:26.202Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:32:14 [consumer] EXCUSED impossible_travel card=C-934133 txn=tx1b1f3203ddd3 event_time=2035-10-14T12:05:39.923Z note=nteb295f47c9 city=Montreal 2035-10-12..2035-10-19
+18:32:20 [consumer] EXCUSED impossible_travel card=C-332990 txn=txa21dcac3e799 event_time=2035-10-14T12:10:25.486Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:32:22 [consumer] EXCUSED impossible_travel card=C-337590 txn=tx6d5ccd349ea0 event_time=2035-10-14T12:12:10.425Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:32:22 [consumer] EXCUSED impossible_travel card=C-184732 txn=tx58d33711e1d7 event_time=2035-10-14T12:12:15.135Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:32:22 [consumer] SUSPECTED card_testing card=C-327269 txn=tx265619631ba4 event_time=2035-10-14T12:12:19.775Z tiny_swipes=5
+18:32:22 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T12:12:34.846Z"}
+18:32:22 [consumer] NOTE nt6c58b3e226 card=C-284852 not travel
+18:32:22 [consumer] messages=74000 swipes=73919 in_person=67860 duplicates=384 suspected_travel=66 suppressed=30 excused=95 held=0 small=614 suspected_testing=60 suppressed_testing=31 travel_alerts=36 testing_alerts=29 alerts_written=65
+18:32:24 [consumer] EXCUSED impossible_travel card=C-320540 txn=tx8aaae67a47a0 event_time=2035-10-14T12:14:17.483Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:32:25 [consumer] EXCUSED impossible_travel card=C-332990 txn=tx56212a69a4e4 event_time=2035-10-14T12:15:36.018Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:32:25 [consumer] NOTE nt314570c860 card=C-574819 travel city=Miami 2035-10-14..2035-10-16
+18:32:28 [consumer] EXCUSED impossible_travel card=C-914140 txn=txe1c47cff0439 event_time=2035-10-14T12:17:28.767Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:32:30 [consumer] EXCUSED impossible_travel card=C-191692 txn=tx39fa9e8cab70 event_time=2035-10-14T12:19:03.078Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:32:32 [consumer] messages=76062 swipes=75980 in_person=69733 duplicates=394 suspected_travel=69 suppressed=33 excused=99 held=0 small=639 suspected_testing=62 suppressed_testing=33 travel_alerts=36 testing_alerts=29 alerts_written=65
+18:32:33 [consumer] EXCUSED impossible_travel card=C-802777 txn=tx89558db88169 event_time=2035-10-14T12:22:37.470Z note=nt60b29252f0 city=Houston 2035-10-12..2035-10-18
+18:32:34 [consumer] EXCUSED impossible_travel card=C-320540 txn=txf6ef8aff4f43 event_time=2035-10-14T12:22:56.596Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:32:34 [consumer] SUSPECTED impossible_travel card=C-128402 txn=tx1ad6b0ade9e5 event_time=2035-10-14T12:23:19.744Z speed=6,140 km/h
+18:32:34 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T12:23:39.845Z"}
+18:32:35 [consumer] SUSPECTED impossible_travel card=C-085703 txn=txd40966ddfccb event_time=2035-10-14T12:17:48.500Z speed=7,378 km/h
+18:32:39 [consumer] EXCUSED impossible_travel card=C-758001 txn=tx19ec8a28379e event_time=2035-10-14T12:26:57.109Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:32:39 [consumer] EXCUSED impossible_travel card=C-050627 txn=txa9eaf44ea831 event_time=2035-10-14T12:28:03.962Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:32:40 [consumer] EXCUSED impossible_travel card=C-289011 txn=txa2b0c7b435f2 event_time=2035-10-14T12:28:05.549Z note=nt4b5ea7a175 city=Chicago 2035-10-14..2035-10-17
+18:32:40 [consumer] SUSPECTED card_testing card=C-820643 txn=tx98c735aba304 event_time=2035-10-14T12:29:00.586Z tiny_swipes=5
+18:32:41 [consumer] EXCUSED impossible_travel card=C-914140 txn=tx3dc5374daa1f event_time=2035-10-14T12:29:06.951Z note=nt7275af6c10 city=Seattle 2035-10-14..2035-10-16
+18:32:42 [consumer] EXCUSED impossible_travel card=C-438995 txn=tx30daa24bcf05 event_time=2035-10-14T12:28:59.101Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:32:42 [consumer] EXCUSED impossible_travel card=C-438995 txn=tx604d5f73124a event_time=2035-10-14T12:22:42.077Z note=nt4935a99cd0 city=Phoenix 2035-10-13..2035-10-15
+18:32:42 [consumer] messages=78161 swipes=78079 in_person=71609 duplicates=408 suspected_travel=71 suppressed=33 excused=107 held=0 small=692 suspected_testing=65 suppressed_testing=35 travel_alerts=38 testing_alerts=30 alerts_written=68
+18:32:43 [consumer] EXCUSED impossible_travel card=C-191692 txn=tx6eab23ec7e14 event_time=2035-10-14T12:31:29.439Z note=ntd589a8f063 city=Denver 2035-10-14..2035-10-16
+18:32:44 [consumer] EXCUSED impossible_travel card=C-377114 txn=tx4ee47e194a46 event_time=2035-10-14T12:32:37.789Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:32:45 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T12:33:08.555Z"}
+18:32:47 [consumer] SUSPECTED impossible_travel card=C-656775 txn=tx1b505de33b3d event_time=2035-10-14T12:34:42.452Z speed=4,839 km/h
+18:32:47 [consumer] EXCUSED impossible_travel card=C-050627 txn=tx2fcb35a273ff event_time=2035-10-14T12:35:04.493Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:32:47 [consumer] EXCUSED impossible_travel card=C-462299 txn=tx5919d96861a9 event_time=2035-10-14T12:35:13.126Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:32:48 [consumer] SUSPECTED impossible_travel card=C-172420 txn=txc18a6598ff6e event_time=2035-10-14T12:35:22.145Z speed=10,005 km/h
+18:32:51 [consumer] EXCUSED impossible_travel card=C-289011 txn=txc9d0e97e0b83 event_time=2035-10-14T12:38:43.272Z note=nt4b5ea7a175 city=Chicago 2035-10-14..2035-10-17
+18:32:51 [consumer] SUSPECTED card_testing card=C-199481 txn=tx396af5b2a224 event_time=2035-10-14T12:39:01.624Z tiny_swipes=5
+18:32:52 [consumer] messages=80291 swipes=80208 in_person=73562 duplicates=418 suspected_travel=75 suppressed=35 excused=112 held=0 small=747 suspected_testing=70 suppressed_testing=39 travel_alerts=40 testing_alerts=31 alerts_written=71
+18:32:53 [consumer] EXCUSED impossible_travel card=C-462299 txn=txbebdea566dc8 event_time=2035-10-14T12:40:13.763Z note=nt6b36947435 city=Montreal 2035-10-13..2035-10-15
+18:32:53 [consumer] NOTE nt98a2d03e41 card=C-334452 travel city=Mexico City 2035-10-12..2035-10-16
+18:32:55 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T12:42:16.338Z"}
+18:32:56 [consumer] EXCUSED impossible_travel card=C-756587 txn=tx792ce01e7714 event_time=2035-10-14T12:43:14.001Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:32:57 [consumer] EXCUSED impossible_travel card=C-619432 txn=txfb0cf4bda7ba event_time=2035-10-14T12:43:45.271Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:32:58 [consumer] EXCUSED impossible_travel card=C-574819 txn=tx6f06da49ff21 event_time=2035-10-14T12:44:52.320Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:32:58 [consumer] SUSPECTED impossible_travel card=C-543279 txn=txdd613e934c1f event_time=2035-10-14T12:37:11.005Z speed=4,469 km/h
+18:32:58 [consumer] EXCUSED impossible_travel card=C-377114 txn=tx320306734e7f event_time=2035-10-14T12:45:26.036Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:33:02 [consumer] messages=82380 swipes=82297 in_person=75467 duplicates=431 suspected_travel=76 suppressed=35 excused=117 held=0 small=783 suspected_testing=70 suppressed_testing=39 travel_alerts=41 testing_alerts=31 alerts_written=72
+18:33:03 [consumer] EXCUSED impossible_travel card=C-758001 txn=tx85682e14a0e5 event_time=2035-10-14T12:49:55.000Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:33:05 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T12:52:13.909Z"}
+18:33:06 [consumer] NOTE ntc6e555c355 card=C-293213 not travel
+18:33:07 [consumer] NOTE nt1db9daf58f card=C-519201 not travel
+18:33:07 [consumer] EXCUSED impossible_travel card=C-934133 txn=tx848d57719603 event_time=2035-10-14T12:54:02.566Z note=nteb295f47c9 city=Montreal 2035-10-12..2035-10-19
+18:33:08 [consumer] EXCUSED impossible_travel card=C-332990 txn=txf6d578fa7cd3 event_time=2035-10-14T12:54:25.908Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:33:08 [consumer] EXCUSED impossible_travel card=C-574819 txn=tx2e4d61787a34 event_time=2035-10-14T12:54:51.831Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:33:08 [consumer] SUSPECTED impossible_travel card=C-087815 txn=tx51ccfbedde48 event_time=2035-10-14T12:55:06.632Z speed=4,529 km/h
+18:33:09 [consumer] SUSPECTED card_testing card=C-715294 txn=tx06077464ed4f event_time=2035-10-14T12:55:32.349Z tiny_swipes=5
+18:33:10 [consumer] EXCUSED impossible_travel card=C-756587 txn=tx1637474a9c0a event_time=2035-10-14T12:56:30.211Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:33:11 [consumer] EXCUSED impossible_travel card=C-337590 txn=txb19ffbe2be1f event_time=2035-10-14T12:56:58.654Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:33:12 [consumer] EXCUSED impossible_travel card=C-377114 txn=tx4a96dff7480a event_time=2035-10-14T12:57:52.171Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:33:12 [consumer] messages=84634 swipes=84549 in_person=77493 duplicates=441 suspected_travel=77 suppressed=35 excused=124 held=0 small=813 suspected_testing=71 suppressed_testing=39 travel_alerts=42 testing_alerts=32 alerts_written=74
+18:33:13 [consumer] SUSPECTED impossible_travel card=C-974829 txn=tx9af522118fe6 event_time=2035-10-14T12:58:57.839Z speed=4,115 km/h
+18:33:14 [consumer] EXCUSED impossible_travel card=C-802777 txn=tx5675f93e5454 event_time=2035-10-14T13:00:02.585Z note=nt60b29252f0 city=Houston 2035-10-12..2035-10-18
+18:33:14 [consumer] EXCUSED impossible_travel card=C-334452 txn=tx4ad907f51c6e event_time=2035-10-14T13:00:43.029Z note=nt98a2d03e41 city=Mexico City 2035-10-12..2035-10-16
+18:33:15 [consumer] SUSPECTED impossible_travel card=C-632543 txn=tx63bd6aa90a85 event_time=2035-10-14T13:01:39.578Z speed=6,640 km/h
+18:33:15 [consumer] SUSPECTED impossible_travel card=C-130274 txn=txc4bf0f82d654 event_time=2035-10-14T13:01:49.402Z speed=11,777 km/h
+18:33:16 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T13:02:33.596Z"}
+18:33:16 [consumer] EXCUSED impossible_travel card=C-619432 txn=tx10381c6e1554 event_time=2035-10-14T13:02:29.723Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:33:16 [consumer] EXCUSED impossible_travel card=C-704020 txn=tx9899e4a9bed9 event_time=2035-10-14T13:02:29.882Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:33:17 [consumer] SUSPECTED card_testing card=C-465370 txn=tx837d605bfdeb event_time=2035-10-14T13:03:40.430Z tiny_swipes=5
+18:33:17 [consumer] EXCUSED impossible_travel card=C-934133 txn=tx7992df3f4145 event_time=2035-10-14T13:04:22.633Z note=nteb295f47c9 city=Montreal 2035-10-12..2035-10-19
+18:33:18 [consumer] SUSPECTED impossible_travel card=C-247435 txn=txb8ba531bd3de event_time=2035-10-14T13:04:41.486Z speed=9,587 km/h
+18:33:18 [consumer] EXCUSED impossible_travel card=C-184732 txn=tx740780c7345e event_time=2035-10-14T13:05:04.177Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:33:18 [consumer] EXCUSED impossible_travel card=C-758001 txn=txf732a292a92e event_time=2035-10-14T13:00:58.420Z note=nt5263b6b268 city=Miami 2035-10-14..2035-10-15
+18:33:19 [consumer] EXCUSED impossible_travel card=C-377114 txn=tx02de41f4df4f event_time=2035-10-14T13:05:42.152Z note=nta5101a491b city=Miami 2035-10-14..2035-10-16
+18:33:20 [consumer] EXCUSED impossible_travel card=C-704020 txn=tx28b3a16d4505 event_time=2035-10-14T13:07:16.583Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:33:21 [consumer] EXCUSED impossible_travel card=C-574819 txn=tx369572daaac6 event_time=2035-10-14T13:08:08.984Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:33:22 [consumer] SUSPECTED impossible_travel card=C-627309 txn=tx348ee3d37e1f event_time=2035-10-14T13:08:55.017Z speed=5,580 km/h
+18:33:22 [consumer] messages=86900 swipes=86815 in_person=79525 duplicates=457 suspected_travel=84 suppressed=37 excused=134 held=0 small=851 suspected_testing=77 suppressed_testing=44 travel_alerts=47 testing_alerts=33 alerts_written=80
+18:33:24 [consumer] EXCUSED impossible_travel card=C-332990 txn=tx74daed7fd9b5 event_time=2035-10-14T12:59:18.995Z note=nt73e172c0c8 city=Mexico City 2035-10-12..2035-10-15
+18:33:24 [consumer] EXCUSED impossible_travel card=C-934133 txn=tx3461f51aa48a event_time=2035-10-14T13:11:46.109Z note=nteb295f47c9 city=Montreal 2035-10-12..2035-10-19
+18:33:26 [consumer] EXCUSED impossible_travel card=C-334452 txn=txf141070ae680 event_time=2035-10-14T13:13:31.331Z note=nt98a2d03e41 city=Mexico City 2035-10-12..2035-10-16
+18:33:26 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T13:13:50.427Z"}
+18:33:27 [consumer] EXCUSED impossible_travel card=C-406683 txn=tx105fa177c432 event_time=2035-10-14T13:12:36.405Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:33:27 [consumer] EXCUSED impossible_travel card=C-406683 txn=tx41fe1e973949 event_time=2035-10-14T13:07:55.322Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:33:28 [consumer] EXCUSED impossible_travel card=C-619432 txn=txa4aba3e758dc event_time=2035-10-14T13:15:42.040Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:33:30 [consumer] EXCUSED impossible_travel card=C-802777 txn=txb6495a5f2b9d event_time=2035-10-14T13:18:12.031Z note=nt60b29252f0 city=Houston 2035-10-12..2035-10-18
+18:33:31 [consumer] EXCUSED impossible_travel card=C-184732 txn=tx3d22ad25eaf1 event_time=2035-10-14T13:18:59.660Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:33:32 [consumer] EXCUSED impossible_travel card=C-802777 txn=tx8faecda1811a event_time=2035-10-14T13:06:37.913Z note=nt60b29252f0 city=Houston 2035-10-12..2035-10-18
+18:33:32 [consumer] messages=89246 swipes=89161 in_person=81675 duplicates=470 suspected_travel=85 suppressed=38 excused=143 held=0 small=887 suspected_testing=77 suppressed_testing=44 travel_alerts=47 testing_alerts=33 alerts_written=80
+18:33:33 [consumer] SUSPECTED impossible_travel card=C-027716 txn=txd7d94bf87351 event_time=2035-10-14T13:22:01.033Z speed=5,116 km/h
+18:33:34 [consumer] EXCUSED impossible_travel card=C-337590 txn=txa5178b90e60f event_time=2035-10-14T13:22:53.598Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:33:34 [consumer] EXCUSED impossible_travel card=C-574819 txn=txca67ea768985 event_time=2035-10-14T13:23:12.873Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:33:35 [consumer] EXCUSED impossible_travel card=C-619432 txn=txcbfef3a8ddd8 event_time=2035-10-14T13:23:47.099Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:33:35 [consumer] SUSPECTED card_testing card=C-766499 txn=tx85fb55ca1a25 event_time=2035-10-14T13:23:58.734Z tiny_swipes=5
+18:33:36 [consumer] SUSPECTED impossible_travel card=C-677240 txn=tx128d4df0ecc5 event_time=2035-10-14T13:18:10.877Z speed=11,530 km/h
+18:33:36 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T13:25:18.834Z"}
+18:33:40 [consumer] EXCUSED impossible_travel card=C-050627 txn=txe221a872453e event_time=2035-10-14T13:29:54.635Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:33:41 [consumer] EXCUSED impossible_travel card=C-778908 txn=txb69085c890a2 event_time=2035-10-14T13:30:01.393Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:33:42 [consumer] messages=91642 swipes=91557 in_person=83859 duplicates=478 suspected_travel=91 suppressed=42 excused=148 held=0 small=909 suspected_testing=81 suppressed_testing=47 travel_alerts=49 testing_alerts=34 alerts_written=83
+18:33:43 [consumer] SUSPECTED card_testing card=C-823384 txn=tx69b9cb6804e3 event_time=2035-10-14T13:32:17.288Z tiny_swipes=5
+18:33:45 [consumer] NOTE nt877c2abe0f card=C-921279 travel city=London 2035-11-03..2035-11-08
+18:33:46 [consumer] SUSPECTED impossible_travel card=C-168036 txn=txca1f50908bf8 event_time=2035-10-14T13:36:16.999Z speed=5,818 km/h
+18:33:46 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2035-10-14T13:36:28.666Z"}
+18:33:47 [consumer] EXCUSED impossible_travel card=C-334452 txn=tx6cf400b5ac2c event_time=2035-10-14T13:37:32.024Z note=nt98a2d03e41 city=Mexico City 2035-10-12..2035-10-16
+18:33:47 [consumer] NOTE nt948a320466 card=C-947860 travel city=Houston 2035-10-14..2035-10-20
+18:33:49 [consumer] NOTE nt8e2864e67b card=C-731217 travel city=Phoenix 2035-11-25..2035-11-25
+18:33:50 [consumer] EXCUSED impossible_travel card=C-320540 txn=tx08e2fa86d069 event_time=2035-10-14T13:41:21.740Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:33:50 [consumer] EXCUSED impossible_travel card=C-778908 txn=tx3a0d4752f862 event_time=2035-10-14T13:41:14.812Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:33:50 [consumer] EXCUSED impossible_travel card=C-602527 txn=tx2b791bbd99a3 event_time=2035-10-14T13:41:06.580Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:33:51 [consumer] SUSPECTED impossible_travel card=C-302451 txn=txe40662d72411 event_time=2035-10-14T13:42:20.110Z speed=9,905 km/h
+18:33:52 [consumer] EXCUSED impossible_travel card=C-289011 txn=txfebe82950ff9 event_time=2035-10-14T13:42:57.163Z note=nt4b5ea7a175 city=Chicago 2035-10-14..2035-10-17
+18:33:52 [consumer] messages=93965 swipes=93877 in_person=85972 duplicates=497 suspected_travel=93 suppressed=42 excused=153 held=0 small=913 suspected_testing=82 suppressed_testing=47 travel_alerts=51 testing_alerts=35 alerts_written=86
+18:33:55 [consumer] EXCUSED impossible_travel card=C-602527 txn=txc69096c681dd event_time=2035-10-14T13:47:08.542Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:33:56 [consumer] EXCUSED impossible_travel card=C-320540 txn=txba7a8377b8c0 event_time=2035-10-14T13:47:33.483Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:33:57 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T13:49:14.989Z"}
+18:33:57 [consumer] EXCUSED impossible_travel card=C-406683 txn=txadd3b4b89fa8 event_time=2035-10-14T13:49:23.672Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:33:58 [consumer] EXCUSED impossible_travel card=C-334452 txn=txb13718b096f2 event_time=2035-10-14T13:50:28.820Z note=nt98a2d03e41 city=Mexico City 2035-10-12..2035-10-16
+18:34:00 [consumer] SUSPECTED impossible_travel card=C-187291 txn=tx90761670a78b event_time=2035-10-14T13:53:23.653Z speed=4,793 km/h
+18:34:02 [consumer] messages=96449 swipes=96361 in_person=88231 duplicates=516 suspected_travel=96 suppressed=44 excused=157 held=0 small=915 suspected_testing=82 suppressed_testing=47 travel_alerts=52 testing_alerts=35 alerts_written=87
+18:34:03 [consumer] EXCUSED impossible_travel card=C-756587 txn=tx7cd185054e0a event_time=2035-10-14T13:47:04.844Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:34:03 [consumer] EXCUSED impossible_travel card=C-574819 txn=tx90f7bd197a40 event_time=2035-10-14T13:56:08.216Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:34:03 [consumer] EXCUSED impossible_travel card=C-282138 txn=tx84184ab9b0cf event_time=2035-10-14T13:56:55.131Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:34:04 [consumer] EXCUSED impossible_travel card=C-050627 txn=txf8e598d2c71d event_time=2035-10-14T13:57:21.541Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:34:07 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T14:02:27.068Z"}
+18:34:07 [consumer] EXCUSED impossible_travel card=C-619432 txn=tx90743386f961 event_time=2035-10-14T14:02:01.270Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:34:08 [consumer] EXCUSED impossible_travel card=C-406683 txn=txc28c47c189c9 event_time=2035-10-14T14:02:58.925Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:34:09 [consumer] SUSPECTED impossible_travel card=C-663457 txn=tx506cbb2fd9f4 event_time=2035-10-14T14:04:59.824Z speed=10,490 km/h
+18:34:09 [consumer] EXCUSED impossible_travel card=C-282138 txn=tx44345371dbcc event_time=2035-10-14T14:05:13.731Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:34:09 [consumer] EXCUSED impossible_travel card=C-756587 txn=txb011ae1866a5 event_time=2035-10-14T14:05:54.845Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:34:09 [consumer] EXCUSED impossible_travel card=C-184732 txn=tx8e94ddcae4a8 event_time=2035-10-14T14:05:26.707Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:34:09 [consumer] SUSPECTED card_testing card=C-593938 txn=tx2f5ef61deb67 event_time=2035-10-14T14:05:54.586Z tiny_swipes=5
+18:34:10 [consumer] NOTE nt664325f5e7 card=C-080703 not travel
+18:34:10 [consumer] EXCUSED impossible_travel card=C-867161 txn=tx967cd38e0e12 event_time=2035-10-14T14:07:14.976Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:34:11 [consumer] SUSPECTED impossible_travel card=C-726169 txn=tx3d261f75eef1 event_time=2035-10-14T14:07:36.359Z speed=11,585 km/h
+18:34:12 [consumer] EXCUSED impossible_travel card=C-334452 txn=tx52dd5b807f75 event_time=2035-10-14T14:08:51.693Z note=nt98a2d03e41 city=Mexico City 2035-10-12..2035-10-16
+18:34:12 [consumer] messages=98986 swipes=98896 in_person=90542 duplicates=529 suspected_travel=100 suppressed=46 excused=168 held=0 small=929 suspected_testing=85 suppressed_testing=49 travel_alerts=54 testing_alerts=36 alerts_written=90
+18:34:13 [consumer] NOTE ntcec80df67b card=C-345811 travel city=Houston 2035-10-14..2035-10-17
+18:34:13 [consumer] EXCUSED impossible_travel card=C-574819 txn=tx975b85d3da46 event_time=2035-10-14T14:10:24.293Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:34:14 [consumer] SUSPECTED impossible_travel card=C-108077 txn=txd0c9388e5e1a event_time=2035-10-14T14:11:12.442Z speed=2,362 km/h
+18:34:14 [consumer] SUSPECTED card_testing card=C-940705 txn=tx967282d06fce event_time=2035-10-14T14:11:47.082Z tiny_swipes=5
+18:34:16 [consumer] EXCUSED impossible_travel card=C-184732 txn=tx69ad36bc79bb event_time=2035-10-14T14:14:09.400Z note=ntd62c64f396 city=Miami 2035-10-14..2035-10-19
+18:34:16 [consumer] EXCUSED impossible_travel card=C-337590 txn=txdfaaa698b3e3 event_time=2035-10-14T12:03:10.674Z note=nt90ac1a270b city=Houston 2035-10-13..2035-10-20
+18:34:16 [consumer] EXCUSED impossible_travel card=C-867161 txn=tx6244685d07f7 event_time=2035-10-14T14:15:32.208Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:34:17 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2035-10-14T14:16:57.487Z"}
+18:34:18 [consumer] EXCUSED impossible_travel card=C-619432 txn=txd8adb4b863f1 event_time=2035-10-14T14:17:52.407Z note=ntde2b059712 city=Phoenix 2035-10-13..2035-10-15
+18:34:21 [consumer] EXCUSED impossible_travel card=C-289011 txn=tx7109b5fdd6a2 event_time=2035-10-14T14:22:17.580Z note=nt4b5ea7a175 city=Chicago 2035-10-14..2035-10-17
+18:34:22 [consumer] SUSPECTED impossible_travel card=C-058886 txn=txa3b24e0ecd18 event_time=2035-10-14T14:18:05.133Z speed=4,752 km/h
+18:34:22 [consumer] messages=101586 swipes=101496 in_person=92926 duplicates=539 suspected_travel=105 suppressed=49 excused=174 held=0 small=937 suspected_testing=87 suppressed_testing=50 travel_alerts=56 testing_alerts=37 alerts_written=93
+18:34:23 [consumer] SUSPECTED impossible_travel card=C-775413 txn=tx5b08662d4090 event_time=2035-10-14T14:23:10.455Z speed=2,183 km/h
+18:34:24 [consumer] EXCUSED impossible_travel card=C-704020 txn=txafe49bbf326a event_time=2035-10-14T14:26:30.644Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:34:25 [consumer] EXCUSED impossible_travel card=C-345811 txn=tx373e351c280b event_time=2035-10-14T14:27:13.595Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:34:26 [consumer] SUSPECTED impossible_travel card=C-991760 txn=txfc8f9bea28c3 event_time=2035-10-14T14:20:28.960Z speed=5,082 km/h
+18:34:27 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T14:31:30.264Z"}
+18:34:28 [consumer] SUSPECTED card_testing card=C-470804 txn=tx2d4990f53be9 event_time=2035-10-14T14:31:31.834Z tiny_swipes=5
+18:34:28 [consumer] EXCUSED impossible_travel card=C-778908 txn=tx04f32a868f32 event_time=2035-10-14T14:33:02.353Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:34:30 [consumer] EXCUSED impossible_travel card=C-778908 txn=tx04f32a868f32 event_time=2035-10-14T14:33:02.353Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:34:30 [consumer] EXCUSED impossible_travel card=C-704020 txn=tx8acf65cf7874 event_time=2035-10-14T14:34:53.055Z note=nte337f8de44 city=Denver 2035-10-13..2035-10-20
+18:34:31 [consumer] EXCUSED impossible_travel card=C-947860 txn=tx55614a425dc8 event_time=2035-10-14T14:35:52.361Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:34:31 [consumer] EXCUSED impossible_travel card=C-320540 txn=tx29303e38196f event_time=2035-10-14T14:37:14.610Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:34:32 [consumer] EXCUSED impossible_travel card=C-050627 txn=tx2fe608ffa123 event_time=2035-10-14T14:37:58.958Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:34:32 [consumer] messages=104262 swipes=104172 in_person=95385 duplicates=545 suspected_travel=107 suppressed=49 excused=182 held=0 small=949 suspected_testing=92 suppressed_testing=54 travel_alerts=58 testing_alerts=38 alerts_written=96
+18:34:33 [consumer] EXCUSED impossible_travel card=C-574819 txn=tx49b0d28ce3ce event_time=2035-10-14T14:39:17.421Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:34:33 [consumer] EXCUSED impossible_travel card=C-602527 txn=tx9c1ae96a5d03 event_time=2035-10-14T14:39:51.837Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:34:33 [consumer] EXCUSED impossible_travel card=C-345811 txn=tx75cdf366d213 event_time=2035-10-14T14:40:01.589Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:34:33 [consumer] SUSPECTED impossible_travel card=C-346935 txn=txcfe7a9ec4028 event_time=2035-10-14T14:40:49.631Z speed=4,782 km/h
+18:34:34 [consumer] SUSPECTED card_testing card=C-230542 txn=tx3d763136750d event_time=2035-10-14T14:41:36.552Z tiny_swipes=5
+18:34:35 [consumer] EXCUSED impossible_travel card=C-778908 txn=txc8eaebea42c5 event_time=2035-10-14T14:42:37.491Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:34:35 [consumer] EXCUSED impossible_travel card=C-289011 txn=txcf164743ef96 event_time=2035-10-14T14:43:34.002Z note=nt4b5ea7a175 city=Chicago 2035-10-14..2035-10-17
+18:34:36 [consumer] EXCUSED impossible_travel card=C-947860 txn=tx3e669f720a01 event_time=2035-10-14T14:44:04.838Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:34:36 [consumer] NOTE ntc32d39f6b7 card=C-982679 not travel
+18:34:37 [consumer] EXCUSED impossible_travel card=C-320540 txn=tx144d61d7a545 event_time=2035-10-14T14:45:05.199Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:34:38 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T14:47:52.818Z"}
+18:34:39 [consumer] EXCUSED impossible_travel card=C-334452 txn=tx81f5d4ba612f event_time=2035-10-14T14:49:17.583Z note=nt98a2d03e41 city=Mexico City 2035-10-12..2035-10-16
+18:34:40 [consumer] SUSPECTED card_testing card=C-847144 txn=txb967ab60c195 event_time=2035-10-14T14:51:10.303Z tiny_swipes=5
+18:34:41 [consumer] EXCUSED impossible_travel card=C-050627 txn=tx1bfa6fae69fe event_time=2035-10-14T14:52:42.119Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:34:42 [consumer] EXCUSED impossible_travel card=C-756587 txn=txdc0d6205a2c9 event_time=2035-10-14T14:53:10.713Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:34:42 [consumer] EXCUSED impossible_travel card=C-602527 txn=tx87e0527767e1 event_time=2035-10-14T14:54:21.683Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:34:42 [consumer] messages=106986 swipes=106895 in_person=97884 duplicates=559 suspected_travel=111 suppressed=52 excused=193 held=0 small=961 suspected_testing=96 suppressed_testing=56 travel_alerts=59 testing_alerts=40 alerts_written=99
+18:34:43 [consumer] SUSPECTED card_testing card=C-892217 txn=txc6d706f507df event_time=2035-10-14T14:55:14.599Z tiny_swipes=5
+18:34:44 [consumer] EXCUSED impossible_travel card=C-289011 txn=tx015803494ac4 event_time=2035-10-14T14:56:27.056Z note=nt4b5ea7a175 city=Chicago 2035-10-14..2035-10-17
+18:34:47 [consumer] SUSPECTED card_testing card=C-461810 txn=tx263a604ef783 event_time=2035-10-14T15:00:43.992Z tiny_swipes=5
+18:34:48 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T15:03:49.404Z"}
+18:34:48 [consumer] EXCUSED impossible_travel card=C-282138 txn=tx094898c94c66 event_time=2035-10-14T15:03:13.273Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:34:48 [consumer] SUSPECTED impossible_travel card=C-512751 txn=tx8b5848dd15c2 event_time=2035-10-14T15:03:15.110Z speed=6,294 km/h
+18:34:49 [consumer] EXCUSED impossible_travel card=C-574819 txn=tx39f106916bbc event_time=2035-10-14T15:04:51.226Z note=nt314570c860 city=Miami 2035-10-14..2035-10-16
+18:34:51 [consumer] EXCUSED impossible_travel card=C-320540 txn=txefbdf14eb982 event_time=2035-10-14T15:08:04.467Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:34:51 [consumer] EXCUSED impossible_travel card=C-947860 txn=tx782080a38c56 event_time=2035-10-14T15:08:10.180Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:34:52 [consumer] SUSPECTED impossible_travel card=C-491539 txn=tx468582855578 event_time=2035-10-14T15:09:06.861Z speed=6,658 km/h
+18:34:52 [consumer] SUSPECTED card_testing card=C-580697 txn=tx2d7efbeca876 event_time=2035-10-14T15:09:15.864Z tiny_swipes=5
+18:34:52 [consumer] SUSPECTED impossible_travel card=C-765184 txn=tx24f95a732d2d event_time=2035-10-14T15:09:53.323Z speed=2,035 km/h
+18:34:52 [consumer] messages=109765 swipes=109674 in_person=100425 duplicates=573 suspected_travel=117 suppressed=55 excused=198 held=0 small=980 suspected_testing=104 suppressed_testing=61 travel_alerts=62 testing_alerts=43 alerts_written=105
+18:34:54 [consumer] EXCUSED impossible_travel card=C-282138 txn=txd61365d97bcc event_time=2035-10-14T15:12:42.508Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:34:55 [consumer] EXCUSED impossible_travel card=C-867161 txn=txdec22c343196 event_time=2035-10-14T15:13:54.130Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:34:56 [consumer] EXCUSED impossible_travel card=C-406683 txn=tx6bff379956d0 event_time=2035-10-14T15:16:17.676Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:34:58 [consumer] EXCUSED impossible_travel card=C-867161 txn=tx0d65e142ce2e event_time=2035-10-14T15:19:30.399Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:34:58 [consumer] EXCUSED impossible_travel card=C-345811 txn=tx580a95642ec9 event_time=2035-10-14T15:19:15.412Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:34:58 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T15:20:26.671Z"}
+18:34:59 [consumer] EXCUSED impossible_travel card=C-406683 txn=tx9b70f3861c2c event_time=2035-10-14T15:20:29.642Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:34:59 [consumer] EXCUSED impossible_travel card=C-320540 txn=tx4b376d9e6d69 event_time=2035-10-14T15:21:03.770Z note=nt175b6706fb city=Mexico City 2035-10-12..2035-10-18
+18:35:00 [consumer] EXCUSED impossible_travel card=C-947860 txn=tx8dd83d9c5765 event_time=2035-10-14T15:21:55.639Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:35:00 [consumer] SUSPECTED impossible_travel card=C-930678 txn=txb51766af5f7a event_time=2035-10-14T15:23:33.624Z speed=7,657 km/h
+18:35:01 [consumer] SUSPECTED card_testing card=C-310532 txn=tx1ae1ee31d2c3 event_time=2035-10-14T15:24:59.754Z tiny_swipes=5
+18:35:02 [consumer] EXCUSED impossible_travel card=C-756587 txn=tx0805c902f7c9 event_time=2035-10-14T15:25:40.218Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:35:02 [consumer] messages=112475 swipes=112384 in_person=102915 duplicates=584 suspected_travel=119 suppressed=56 excused=207 held=0 small=988 suspected_testing=106 suppressed_testing=62 travel_alerts=63 testing_alerts=44 alerts_written=107
+18:35:06 [consumer] SUSPECTED card_testing card=C-862882 txn=txa251bd6ff348 event_time=2035-10-14T15:32:05.142Z tiny_swipes=5
+18:35:09 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T15:36:54.470Z"}
+18:35:09 [consumer] EXCUSED impossible_travel card=C-947860 txn=txbe40d78c761f event_time=2035-10-14T15:37:41.842Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:35:10 [consumer] NOTE nt1a0b168935 card=C-463506 not travel
+18:35:10 [consumer] SUSPECTED impossible_travel card=C-875081 txn=tx32509ddbe2e2 event_time=2035-10-14T15:38:04.236Z speed=4,905 km/h
+18:35:12 [consumer] EXCUSED impossible_travel card=C-345811 txn=txc868b2e33a8d event_time=2035-10-14T15:40:30.221Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:35:12 [consumer] messages=115393 swipes=115301 in_person=105557 duplicates=605 suspected_travel=121 suppressed=57 excused=209 held=0 small=1002 suspected_testing=110 suppressed_testing=65 travel_alerts=64 testing_alerts=45 alerts_written=109
+18:35:14 [consumer] SUSPECTED card_testing card=C-035599 txn=tx64e5ab7353a7 event_time=2035-10-14T15:44:15.567Z tiny_swipes=5
+18:35:15 [consumer] EXCUSED impossible_travel card=C-867161 txn=tx6465df2024ec event_time=2035-10-14T15:46:28.218Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:35:15 [consumer] EXCUSED impossible_travel card=C-778908 txn=tx0f566784155e event_time=2035-10-14T15:45:47.631Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:35:15 [consumer] SUSPECTED impossible_travel card=C-277079 txn=tx867a0b2c3795 event_time=2035-10-14T15:45:45.080Z speed=2,665 km/h
+18:35:17 [consumer] EXCUSED impossible_travel card=C-282138 txn=tx8bc2c4f8816d event_time=2035-10-14T15:49:48.761Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:35:19 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T15:53:48.683Z"}
+18:35:19 [consumer] EXCUSED impossible_travel card=C-867161 txn=txe901c05cb835 event_time=2035-10-14T15:53:46.348Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:35:19 [consumer] NOTE nt90e25ee01b card=C-020260 not travel
+18:35:20 [consumer] EXCUSED impossible_travel card=C-778908 txn=tx2f9755572a37 event_time=2035-10-14T15:54:40.841Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:35:20 [consumer] EXCUSED impossible_travel card=C-282138 txn=tx65e16d3c9f32 event_time=2035-10-14T15:54:55.334Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:35:20 [consumer] SUSPECTED impossible_travel card=C-921279 txn=txec56d03b10ef event_time=2035-10-14T15:54:32.569Z speed=9,848 km/h
+18:35:20 [consumer] SUSPECTED card_testing card=C-345193 txn=tx5c39a7c94f1a event_time=2035-10-14T15:54:26.510Z tiny_swipes=5
+18:35:20 [consumer] SUSPECTED card_testing card=C-028385 txn=txf049851c2462 event_time=2035-10-14T15:54:47.498Z tiny_swipes=5
+18:35:21 [consumer] SUSPECTED impossible_travel card=C-693736 txn=tx48342295f1d2 event_time=2035-10-14T15:56:53.406Z speed=9,656 km/h
+18:35:21 [consumer] SUSPECTED card_testing card=C-367010 txn=tx5cd1752e938d event_time=2035-10-14T15:57:39.591Z tiny_swipes=5
+18:35:22 [consumer] EXCUSED impossible_travel card=C-947860 txn=tx77be1ba6a8fd event_time=2035-10-14T15:58:23.128Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:35:22 [consumer] EXCUSED impossible_travel card=C-756587 txn=tx88ee1e493f7b event_time=2035-10-14T15:58:06.816Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:35:22 [consumer] SUSPECTED card_testing card=C-412151 txn=txf6def196abd0 event_time=2035-10-14T15:48:33.383Z tiny_swipes=5
+18:35:22 [consumer] messages=118383 swipes=118290 in_person=108260 duplicates=621 suspected_travel=124 suppressed=57 excused=217 held=0 small=1037 suspected_testing=125 suppressed_testing=75 travel_alerts=67 testing_alerts=50 alerts_written=117
+18:35:23 [consumer] EXCUSED impossible_travel card=C-050627 txn=txa79820123b7e event_time=2035-10-14T16:00:04.115Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:35:23 [consumer] SUSPECTED impossible_travel card=C-788567 txn=tx53f8c7844a97 event_time=2035-10-14T16:00:15.548Z speed=2,455 km/h
+18:35:24 [consumer] EXCUSED impossible_travel card=C-602527 txn=tx700262d6d4c1 event_time=2035-10-14T16:01:16.766Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:35:25 [consumer] SUSPECTED impossible_travel card=C-130889 txn=tx1ea9b6201840 event_time=2035-10-14T16:03:42.216Z speed=10,960 km/h
+18:35:25 [consumer] EXCUSED impossible_travel card=C-756587 txn=tx6496c90fb4f5 event_time=2035-10-14T16:04:25.094Z note=ntb8f928d3c3 city=London 2035-10-13..2035-10-19
+18:35:29 [consumer] SUSPECTED impossible_travel card=C-608565 txn=txc3ab60ce9cfa event_time=2035-10-14T16:09:51.294Z speed=8,196 km/h
+18:35:29 [consumer] POST /alert alerts=9 status=200 reply={"accepted":9,"duplicates":0,"stream_time":"2035-10-14T16:11:03.074Z"}
+18:35:30 [consumer] EXCUSED impossible_travel card=C-050627 txn=tx624c8cdaae01 event_time=2035-10-14T16:11:55.123Z note=nt5e38618534 city=Chicago 2035-10-14..2035-10-15
+18:35:30 [consumer] SUSPECTED impossible_travel card=C-811018 txn=tx1c0d285afec7 event_time=2035-10-14T16:12:21.389Z speed=7,033 km/h
+18:35:32 [consumer] EXCUSED impossible_travel card=C-867161 txn=tx6ac97cc7a017 event_time=2035-10-14T16:14:38.926Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:35:32 [consumer] messages=121453 swipes=121360 in_person=111086 duplicates=629 suspected_travel=131 suppressed=60 excused=222 held=0 small=1040 suspected_testing=125 suppressed_testing=75 travel_alerts=71 testing_alerts=50 alerts_written=121
+18:35:35 [consumer] SUSPECTED card_testing card=C-583720 txn=txd7c58512dbe4 event_time=2035-10-14T16:19:31.498Z tiny_swipes=5
+18:35:36 [consumer] SUSPECTED impossible_travel card=C-265994 txn=tx07c3946239e7 event_time=2035-10-14T16:20:20.191Z speed=7,719 km/h
+18:35:36 [consumer] SUSPECTED card_testing card=C-352793 txn=tx005cb7cb3bd9 event_time=2035-10-14T16:20:20.166Z tiny_swipes=5
+18:35:37 [consumer] EXCUSED impossible_travel card=C-947860 txn=tx645efe060695 event_time=2035-10-14T16:22:44.431Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:35:37 [consumer] EXCUSED impossible_travel card=C-602527 txn=tx90cb10850252 event_time=2035-10-14T16:22:30.131Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:35:40 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T16:27:40.038Z"}
+18:35:40 [consumer] SUSPECTED card_testing card=C-615881 txn=tx4af5e2168a6e event_time=2035-10-14T16:27:28.487Z tiny_swipes=5
+18:35:42 [consumer] EXCUSED impossible_travel card=C-778908 txn=tx7a4eeaac5a6f event_time=2035-10-14T16:29:43.939Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:35:42 [consumer] SUSPECTED card_testing card=C-884109 txn=txf5c50ab74cd5 event_time=2035-10-14T16:30:15.061Z tiny_swipes=5
+18:35:42 [consumer] messages=124432 swipes=124339 in_person=113795 duplicates=645 suspected_travel=134 suppressed=62 excused=225 held=0 small=1068 suspected_testing=133 suppressed_testing=79 travel_alerts=72 testing_alerts=54 alerts_written=126
+18:35:43 [consumer] EXCUSED impossible_travel card=C-406683 txn=txd7ef7d35ef8d event_time=2035-10-14T16:32:32.925Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:35:46 [consumer] EXCUSED impossible_travel card=C-406683 txn=txd49011813ac9 event_time=2035-10-14T16:37:45.939Z note=nt49bf35c0b6 city=New York 2035-10-14..2035-10-16
+18:35:48 [consumer] SUSPECTED impossible_travel card=C-603974 txn=tx2d1ec40396c7 event_time=2035-10-14T16:40:31.867Z speed=9,077 km/h
+18:35:49 [consumer] EXCUSED impossible_travel card=C-282138 txn=txc367123ac486 event_time=2035-10-14T16:42:35.265Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:35:50 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T16:44:36.753Z"}
+18:35:51 [consumer] EXCUSED impossible_travel card=C-345811 txn=tx3df690e87dbc event_time=2035-10-14T16:45:54.446Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:35:51 [consumer] SUSPECTED impossible_travel card=C-049728 txn=txf89107344088 event_time=2035-10-14T16:45:57.481Z speed=3,834 km/h
+18:35:52 [consumer] SUSPECTED card_testing card=C-133472 txn=tx643d3378f998 event_time=2035-10-14T16:47:08.568Z tiny_swipes=5
+18:35:52 [consumer] messages=127604 swipes=127511 in_person=116689 duplicates=663 suspected_travel=138 suppressed=64 excused=229 held=0 small=1095 suspected_testing=136 suppressed_testing=81 travel_alerts=74 testing_alerts=55 alerts_written=129
+18:35:53 [consumer] EXCUSED impossible_travel card=C-282138 txn=tx299cbd2785ae event_time=2035-10-14T16:49:16.979Z note=ntd283020fbc city=Phoenix 2035-10-12..2035-10-20
+18:35:55 [consumer] SUSPECTED card_testing card=C-969175 txn=tx74f2e88652a2 event_time=2035-10-14T16:47:22.747Z tiny_swipes=5
+18:36:00 [consumer] EXCUSED impossible_travel card=C-867161 txn=txeb3743ac92d7 event_time=2035-10-14T17:00:25.175Z note=ntf1c9781e40 city=Los Angeles 2035-10-12..2035-10-20
+18:36:00 [consumer] SUSPECTED card_testing card=C-786591 txn=tx95f3748aeef2 event_time=2035-10-14T16:58:53.354Z tiny_swipes=5
+18:36:00 [consumer] EXCUSED impossible_travel card=C-345811 txn=tx0cc152d62fab event_time=2035-10-14T17:01:39.314Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:36:01 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T17:02:22.860Z"}
+18:36:01 [consumer] EXCUSED impossible_travel card=C-947860 txn=tx9449af475969 event_time=2035-10-14T17:02:08.567Z note=nt948a320466 city=Houston 2035-10-14..2035-10-20
+18:36:01 [consumer] EXCUSED impossible_travel card=C-778908 txn=tx6651347078de event_time=2035-10-14T16:57:21.030Z note=nt9c667b41c6 city=Los Angeles 2035-10-12..2035-10-19
+18:36:02 [consumer] messages=130890 swipes=130797 in_person=119652 duplicates=683 suspected_travel=141 suppressed=67 excused=234 held=0 small=1142 suspected_testing=140 suppressed_testing=83 travel_alerts=74 testing_alerts=57 alerts_written=131
+18:36:07 [consumer] SUSPECTED card_testing card=C-107732 txn=tx857854527efe event_time=2035-10-14T17:11:24.176Z tiny_swipes=5
+18:36:07 [consumer] EXCUSED impossible_travel card=C-602527 txn=tx61af9971f651 event_time=2035-10-14T17:11:41.709Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:36:09 [consumer] SUSPECTED card_testing card=C-099260 txn=tx51bb8faea867 event_time=2035-10-14T17:14:11.250Z tiny_swipes=5
+18:36:10 [consumer] SUSPECTED card_testing card=C-866094 txn=txf27101890435 event_time=2035-10-14T17:15:49.481Z tiny_swipes=5
+18:36:11 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T17:18:15.869Z"}
+18:36:11 [consumer] SUSPECTED impossible_travel card=C-301183 txn=txadf7302ece22 event_time=2035-10-14T17:17:37.768Z speed=4,904 km/h
+18:36:12 [consumer] EXCUSED impossible_travel card=C-345811 txn=tx99a57af57325 event_time=2035-10-14T17:18:52.881Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:36:12 [consumer] messages=134066 swipes=133973 in_person=122510 duplicates=698 suspected_travel=145 suppressed=70 excused=236 held=0 small=1201 suspected_testing=151 suppressed_testing=91 travel_alerts=75 testing_alerts=60 alerts_written=135
+18:36:14 [consumer] SUSPECTED card_testing card=C-917566 txn=tx40df6df4354f event_time=2035-10-14T17:22:55.822Z tiny_swipes=5
+18:36:15 [consumer] SUSPECTED impossible_travel card=C-936183 txn=tx9f37c3c18566 event_time=2035-10-14T17:24:06.212Z speed=8,057 km/h
+18:36:17 [consumer] EXCUSED impossible_travel card=C-345811 txn=tx30f2753bc53a event_time=2035-10-14T17:27:25.763Z note=ntcec80df67b city=Houston 2035-10-14..2035-10-17
+18:36:19 [consumer] EXCUSED impossible_travel card=C-602527 txn=txbcbb9055a574 event_time=2035-10-14T17:29:41.717Z note=ntf0df57d651 city=Mexico City 2035-10-12..2035-10-18
+18:36:21 [consumer] SUSPECTED card_testing card=C-658581 txn=txf5c6a4e4c313 event_time=2035-10-14T17:28:01.540Z tiny_swipes=5
+18:36:21 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T17:34:09.515Z"}
+18:36:21 [consumer] SUSPECTED card_testing card=C-461861 txn=txb53135b9bc95 event_time=2035-10-14T17:33:35.896Z tiny_swipes=5
+18:36:22 [consumer] messages=137483 swipes=137390 in_person=125619 duplicates=715 suspected_travel=147 suppressed=71 excused=238 held=0 small=1266 suspected_testing=159 suppressed_testing=96 travel_alerts=76 testing_alerts=63 alerts_written=139
+18:36:26 [consumer] SUSPECTED card_testing card=C-232837 txn=txf06ea804fa34 event_time=2035-10-14T17:40:40.413Z tiny_swipes=5
+18:36:27 [consumer] SUSPECTED impossible_travel card=C-265675 txn=tx203a6bbb65ef event_time=2035-10-14T17:41:36.572Z speed=11,638 km/h
+18:36:29 [consumer] NOTE nt7ab077f4fd card=C-707898 not travel
+18:36:29 [consumer] SUSPECTED card_testing card=C-009104 txn=tx5f4e2bfc26bb event_time=2035-10-14T17:46:30.037Z tiny_swipes=5
+18:36:31 [consumer] SUSPECTED card_testing card=C-321551 txn=tx13411a57cbf2 event_time=2035-10-14T17:49:28.024Z tiny_swipes=5
+18:36:32 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2035-10-14T17:50:55.589Z"}
+18:36:33 [consumer] messages=140806 swipes=140901 in_person=128610 duplicates=743 suspected_travel=148 suppressed=71 excused=238 held=0 small=1346 suspected_testing=169 suppressed_testing=103 travel_alerts=77 testing_alerts=66 alerts_written=143
+18:36:36 [consumer] SUSPECTED card_testing card=C-135710 txn=txe24db1e87b57 event_time=2035-10-14T17:57:26.385Z tiny_swipes=5
+18:36:37 [consumer] SUSPECTED impossible_travel card=C-573221 txn=txb4bbfcb21705 event_time=2035-10-14T17:57:55.913Z speed=8,073 km/h
+18:36:40 [consumer] SUSPECTED card_testing card=C-485444 txn=txb10dd4afd71a event_time=2035-10-14T17:52:46.420Z tiny_swipes=5
+18:36:40 [consumer] SUSPECTED card_testing card=C-183496 txn=tx8037d118699b event_time=2035-10-14T18:02:55.487Z tiny_swipes=5
+18:36:40 [consumer] SUSPECTED card_testing card=C-677134 txn=txa045ada21215 event_time=2035-10-14T18:03:32.481Z tiny_swipes=5
+18:36:41 [consumer] SUSPECTED impossible_travel card=C-524809 txn=tx1a8c803dbaef event_time=2035-10-14T18:04:32.635Z speed=4,770 km/h
+18:36:42 [consumer] POST /alert alerts=6 status=200 reply={"accepted":6,"duplicates":0,"stream_time":"2035-10-14T18:07:04.634Z"}
+18:36:43 [consumer] messages=144379 swipes=144285 in_person=131846 duplicates=757 suspected_travel=152 suppressed=73 excused=238 held=0 small=1411 suspected_testing=178 suppressed_testing=108 travel_alerts=79 testing_alerts=70 alerts_written=149
+18:36:45 [consumer] SUSPECTED impossible_travel card=C-874958 txn=tx8587f4075d50 event_time=2035-10-14T18:11:30.438Z speed=7,442 km/h
+18:36:50 [consumer] SUSPECTED impossible_travel card=C-475395 txn=tx8e19504ffa9f event_time=2035-10-14T18:19:15.091Z speed=8,528 km/h
+18:36:52 [consumer] SUSPECTED card_testing card=C-344676 txn=tx2beff70f3565 event_time=2035-10-14T18:22:33.636Z tiny_swipes=5
+18:36:52 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T18:23:36.881Z"}
+18:36:53 [consumer] messages=148041 swipes=147947 in_person=135149 duplicates=783 suspected_travel=155 suppressed=74 excused=238 held=0 small=1457 suspected_testing=181 suppressed_testing=110 travel_alerts=81 testing_alerts=71 alerts_written=152
+18:36:54 [consumer] SUSPECTED impossible_travel card=C-731217 txn=tx907fd1028944 event_time=2035-10-14T18:26:05.405Z speed=11,963 km/h
+18:36:54 [consumer] SUSPECTED card_testing card=C-944643 txn=tx7df92af994e0 event_time=2035-10-14T18:17:48.332Z tiny_swipes=5
+18:36:56 [consumer] SUSPECTED card_testing card=C-658868 txn=tx570821213de2 event_time=2035-10-14T18:29:04.710Z tiny_swipes=5
+18:36:57 [consumer] SUSPECTED impossible_travel card=C-657514 txn=txdc8ddc085965 event_time=2035-10-14T18:29:57.825Z speed=6,009 km/h
+18:36:57 [consumer] SUSPECTED impossible_travel card=C-910956 txn=tx8bbf6ba63496 event_time=2035-10-14T18:30:05.695Z speed=10,154 km/h
+18:36:58 [consumer] SUSPECTED card_testing card=C-852448 txn=tx9ba9e2403f8c event_time=2035-10-14T18:31:09.177Z tiny_swipes=5
+18:36:59 [consumer] SUSPECTED impossible_travel card=C-925904 txn=tx749f17284219 event_time=2035-10-14T18:32:52.458Z speed=6,440 km/h
+18:37:03 [consumer] messages=151589 swipes=151495 in_person=138398 duplicates=800 suspected_travel=160 suppressed=75 excused=238 held=0 small=1504 suspected_testing=190 suppressed_testing=116 travel_alerts=85 testing_alerts=74 alerts_written=159
+18:37:03 [consumer] SUSPECTED card_testing card=C-756464 txn=tx81553e8dd4bf event_time=2035-10-14T18:39:25.866Z tiny_swipes=5
+18:37:03 [consumer] POST /alert alerts=8 status=200 reply={"accepted":8,"duplicates":0,"stream_time":"2035-10-14T18:40:04.520Z"}
+18:37:12 [consumer] SUSPECTED card_testing card=C-625828 txn=txaabfd5130842 event_time=2035-10-14T18:54:09.731Z tiny_swipes=5
+18:37:13 [consumer] messages=155383 swipes=155289 in_person=141845 duplicates=819 suspected_travel=162 suppressed=77 excused=238 held=0 small=1536 suspected_testing=195 suppressed_testing=119 travel_alerts=85 testing_alerts=76 alerts_written=161
+18:37:13 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2035-10-14T18:56:58.357Z"}
+18:37:15 [consumer] SUSPECTED card_testing card=C-780589 txn=tx1f0bbd9e3f62 event_time=2035-10-14T18:58:54.127Z tiny_swipes=5
+18:37:16 [consumer] SUSPECTED card_testing card=C-914885 txn=txe727b74859ba event_time=2035-10-14T19:01:18.468Z tiny_swipes=5
+18:37:18 [consumer] SUSPECTED impossible_travel card=C-254791 txn=txa205e2124aca event_time=2035-10-14T18:56:46.481Z speed=4,317 km/h
+18:37:20 [consumer] SUSPECTED card_testing card=C-881852 txn=tx00dd98731ec6 event_time=2035-10-14T19:08:39.248Z tiny_swipes=5
+18:37:23 [consumer] messages=159334 swipes=159240 in_person=145464 duplicates=839 suspected_travel=165 suppressed=79 excused=238 held=0 small=1567 suspected_testing=201 suppressed_testing=122 travel_alerts=86 testing_alerts=79 alerts_written=165
+18:37:23 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-14T19:15:21.580Z"}
+18:37:24 [consumer] SUSPECTED impossible_travel card=C-362120 txn=txfa16bc879042 event_time=2035-10-14T19:15:16.641Z speed=8,074 km/h
+18:37:24 [consumer] SUSPECTED card_testing card=C-226897 txn=tx982b89afab01 event_time=2035-10-14T19:16:11.880Z tiny_swipes=5
+18:37:26 [consumer] SUSPECTED impossible_travel card=C-859147 txn=txa026e53caa90 event_time=2035-10-14T19:19:12.789Z speed=7,628 km/h
+18:37:26 [consumer] SUSPECTED impossible_travel card=C-723042 txn=tx52970c6d1c64 event_time=2035-10-14T19:19:25.745Z speed=7,312 km/h
+18:37:32 [consumer] SUSPECTED impossible_travel card=C-880980 txn=tx8d1e9726caa7 event_time=2035-10-14T19:23:50.262Z speed=4,470 km/h
+18:37:33 [consumer] messages=163119 swipes=163025 in_person=148925 duplicates=854 suspected_travel=172 suppressed=82 excused=238 held=0 small=1576 suspected_testing=205 suppressed_testing=125 travel_alerts=90 testing_alerts=80 alerts_written=170
+18:37:34 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2035-10-14T19:33:55.592Z"}
+18:37:36 [consumer] SUSPECTED impossible_travel card=C-935031 txn=tx7e99b2c1a536 event_time=2035-10-14T19:39:00.639Z speed=3,271 km/h
+18:37:42 [consumer] SUSPECTED card_testing card=C-807229 txn=tx6f774216a91b event_time=2035-10-14T19:49:10.423Z tiny_swipes=5
+18:37:43 [consumer] messages=167210 swipes=167116 in_person=152665 duplicates=877 suspected_travel=175 suppressed=84 excused=238 held=0 small=1587 suspected_testing=207 suppressed_testing=126 travel_alerts=91 testing_alerts=81 alerts_written=172
+18:37:43 [consumer] SUSPECTED card_testing card=C-652351 txn=tx12a72de4100c event_time=2035-10-14T19:51:42.001Z tiny_swipes=5
+18:37:44 [consumer] NOTE nt97772179e1 card=C-262848 travel city=Boston 2035-11-01..2035-11-04
+18:37:44 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2035-10-14T19:54:07.608Z"}
+18:37:46 [consumer] SUSPECTED impossible_travel card=C-673973 txn=tx3a374a69e839 event_time=2035-10-14T19:57:37.871Z speed=10,388 km/h
+18:37:46 [consumer] NOTE nteeda214b07 card=C-391648 not travel
+18:37:53 [consumer] messages=171172 swipes=171076 in_person=156296 duplicates=898 suspected_travel=178 suppressed=86 excused=238 held=0 small=1596 suspected_testing=209 suppressed_testing=127 travel_alerts=92 testing_alerts=82 alerts_written=174
+18:37:53 [consumer] SUSPECTED impossible_travel card=C-347325 txn=txc6303b5dbf46 event_time=2035-10-14T20:10:55.723Z speed=8,766 km/h
+18:37:53 [consumer] SUSPECTED card_testing card=C-281143 txn=tx3ef42a70be0f event_time=2035-10-14T20:10:41.561Z tiny_swipes=5
+18:37:54 [consumer] SUSPECTED impossible_travel card=C-584773 txn=txa4fcfaf98135 event_time=2035-10-14T20:09:14.887Z speed=8,070 km/h
+18:37:54 [consumer] SUSPECTED card_testing card=C-023819 txn=tx98caa99e6dd5 event_time=2035-10-14T20:15:07.064Z tiny_swipes=5
+18:37:55 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2035-10-14T20:16:43.994Z"}
+18:37:55 [consumer] SUSPECTED card_testing card=C-018393 txn=txbddf7477c34c event_time=2035-10-14T20:17:00.449Z tiny_swipes=5
+18:37:56 [consumer] SUSPECTED impossible_travel card=C-062582 txn=tx32c6c1e9a572 event_time=2035-10-14T20:09:52.515Z speed=10,983 km/h
+18:37:56 [consumer] SUSPECTED impossible_travel card=C-883575 txn=tx389166f877ec event_time=2035-10-14T20:17:53.591Z speed=6,254 km/h
+18:37:57 [consumer] SUSPECTED impossible_travel card=C-942765 txn=txb864e78d7730 event_time=2035-10-14T20:20:27.225Z speed=9,959 km/h
+18:37:57 [consumer] SUSPECTED card_testing card=C-579438 txn=txb6d78653d071 event_time=2035-10-14T20:20:23.060Z tiny_swipes=5
+18:37:58 [consumer] SUSPECTED card_testing card=C-080147 txn=txef3ce1962a8b event_time=2035-10-14T20:22:53.607Z tiny_swipes=5
+18:38:00 [consumer] SUSPECTED impossible_travel card=C-324164 txn=txeedb422af205 event_time=2035-10-14T20:27:49.541Z speed=9,438 km/h
+18:38:02 [consumer] SUSPECTED impossible_travel card=C-279033 txn=txada92ece8aee event_time=2035-10-14T20:31:40.094Z speed=8,172 km/h
+18:38:03 [consumer] messages=175463 swipes=175367 in_person=160206 duplicates=917 suspected_travel=190 suppressed=91 excused=238 held=0 small=1626 suspected_testing=226 suppressed_testing=139 travel_alerts=99 testing_alerts=87 alerts_written=186
+18:38:05 [consumer] POST /alert alerts=8 status=200 reply={"accepted":8,"duplicates":0,"stream_time":"2035-10-14T20:39:23.081Z"}
+18:38:05 [consumer] SUSPECTED impossible_travel card=C-291666 txn=tx5213336e5c53 event_time=2035-10-14T20:32:02.056Z speed=8,073 km/h
+18:38:06 [consumer] SUSPECTED impossible_travel card=C-225888 txn=txd0b5cf50459e event_time=2035-10-14T20:40:38.641Z speed=1,445 km/h
+18:38:06 [consumer] SUSPECTED card_testing card=C-286260 txn=txb7002449ccba event_time=2035-10-14T20:42:05.457Z tiny_swipes=5
+18:38:11 [consumer] SUSPECTED impossible_travel card=C-739170 txn=txbb0910d6cb77 event_time=2035-10-14T20:53:04.622Z speed=1,754 km/h
+18:38:12 [consumer] SUSPECTED card_testing card=C-051479 txn=tx1f384219f651 event_time=2035-10-14T20:56:07.403Z tiny_swipes=5
+18:38:13 [consumer] messages=179601 swipes=179505 in_person=163997 duplicates=937 suspected_travel=195 suppressed=93 excused=238 held=0 small=1642 suspected_testing=228 suppressed_testing=139 travel_alerts=102 testing_alerts=89 alerts_written=191
+18:38:15 [consumer] SUSPECTED card_testing card=C-794208 txn=tx03f1db697019 event_time=2035-10-14T20:58:39.875Z tiny_swipes=5
+18:38:15 [consumer] SUSPECTED card_testing card=C-841708 txn=txb8a356fef8e1 event_time=2035-10-14T21:02:32.037Z tiny_swipes=5
+18:38:15 [consumer] POST /alert alerts=7 status=200 reply={"accepted":7,"duplicates":0,"stream_time":"2035-10-14T21:04:35.902Z"}
+18:38:17 [consumer] SUSPECTED card_testing card=C-401676 txn=tx5a97d43c3abf event_time=2035-10-14T21:07:46.286Z tiny_swipes=5
+18:38:19 [consumer] SUSPECTED impossible_travel card=C-851522 txn=txf75d68e5f23e event_time=2035-10-14T21:12:21.879Z speed=10,884 km/h
+18:38:20 [consumer] SUSPECTED impossible_travel card=C-647430 txn=tx77acc48923e8 event_time=2035-10-14T21:16:59.221Z speed=6,091 km/h
+18:38:20 [consumer] SUSPECTED impossible_travel card=C-583947 txn=tx1ec1661f1522 event_time=2035-10-14T21:17:40.521Z speed=8,697 km/h
+18:38:22 [consumer] SUSPECTED impossible_travel card=C-669688 txn=tx54a964501e5f event_time=2035-10-14T21:22:10.470Z speed=6,563 km/h
+18:38:23 [consumer] messages=184051 swipes=183955 in_person=168050 duplicates=969 suspected_travel=204 suppressed=98 excused=238 held=0 small=1663 suspected_testing=238 suppressed_testing=146 travel_alerts=106 testing_alerts=92 alerts_written=198
+18:38:23 [consumer] SUSPECTED impossible_travel card=C-198353 txn=tx0b70be5e34be event_time=2035-10-14T21:20:31.931Z speed=4,992 km/h
+18:38:25 [consumer] POST /alert alerts=6 status=200 reply={"accepted":6,"duplicates":0,"stream_time":"2035-10-14T21:33:23.348Z"}
+18:38:26 [consumer] SUSPECTED impossible_travel card=C-537378 txn=tx0b6e54eb020f event_time=2035-10-14T21:32:19.611Z speed=10,222 km/h
+18:38:26 [consumer] SUSPECTED card_testing card=C-818117 txn=tx9fb3dd30c7bc event_time=2035-10-14T21:28:59.166Z tiny_swipes=5
+18:38:28 [consumer] SUSPECTED impossible_travel card=C-262848 txn=tx622b8fc89ea4 event_time=2035-10-14T21:41:20.595Z speed=4,113 km/h
+18:38:29 [consumer] SUSPECTED impossible_travel card=C-883782 txn=tx975508e9c70f event_time=2035-10-14T21:41:54.531Z speed=7,455 km/h
+18:38:29 [consumer] SUSPECTED impossible_travel card=C-900292 txn=txe11c7c977e45 event_time=2035-10-14T21:43:52.829Z speed=8,065 km/h
+18:38:30 [consumer] SUSPECTED impossible_travel card=C-184953 txn=txa741bd675f8d event_time=2035-10-14T21:45:46.962Z speed=6,002 km/h
+18:38:32 [consumer] SUSPECTED card_testing card=C-541158 txn=txb8625d01c8d6 event_time=2035-10-14T21:52:04.421Z tiny_swipes=5
+18:38:33 [consumer] messages=188432 swipes=188336 in_person=172088 duplicates=989 suspected_travel=214 suppressed=102 excused=238 held=0 small=1673 suspected_testing=243 suppressed_testing=149 travel_alerts=112 testing_alerts=94 alerts_written=206
+18:38:34 [consumer] SUSPECTED impossible_travel card=C-569889 txn=tx15296f624d75 event_time=2035-10-14T21:58:59.790Z speed=3,954 km/h
+18:38:34 [consumer] SUSPECTED impossible_travel card=C-569311 txn=txfdb03c0aba2b event_time=2035-10-14T21:59:20.788Z speed=10,645 km/h
+18:38:35 [consumer] SUSPECTED impossible_travel card=C-731320 txn=txb056b861d24b event_time=2035-10-14T22:00:54.015Z speed=6,454 km/h
+18:38:35 [consumer] SUSPECTED card_testing card=C-257774 txn=tx5a346f7bcba2 event_time=2035-10-14T22:01:15.154Z tiny_swipes=5
+18:38:36 [consumer] POST /alert alerts=11 status=200 reply={"accepted":11,"duplicates":0,"stream_time":"2035-10-14T22:05:30.208Z"}
+18:38:36 [consumer] SUSPECTED card_testing card=C-981435 txn=txd0c577122426 event_time=2035-10-14T22:03:52.705Z tiny_swipes=5
+18:38:37 [consumer] SUSPECTED impossible_travel card=C-208437 txn=tx823355249619 event_time=2035-10-14T22:07:55.662Z speed=3,070 km/h
+18:38:38 [consumer] SUSPECTED impossible_travel card=C-825173 txn=tx8a810fb5bd1a event_time=2035-10-14T22:12:26.484Z speed=8,075 km/h
+18:38:39 [consumer] SUSPECTED card_testing card=C-713722 txn=tx911d2317e9c7 event_time=2035-10-14T22:18:16.780Z tiny_swipes=5
+18:38:40 [consumer] SUSPECTED card_testing card=C-967504 txn=tx7b5a7f32993a event_time=2035-10-14T22:18:54.684Z tiny_swipes=5
+18:38:43 [consumer] messages=193151 swipes=193055 in_person=176439 duplicates=1012 suspected_travel=227 suppressed=110 excused=238 held=0 small=1705 suspected_testing=259 suppressed_testing=161 travel_alerts=117 testing_alerts=98 alerts_written=215
+18:38:45 [consumer] SUSPECTED card_testing card=C-477259 txn=txc4cf612588d1 event_time=2035-10-14T22:39:42.490Z tiny_swipes=5
+18:38:46 [consumer] POST /alert alerts=6 status=200 reply={"accepted":6,"duplicates":0,"stream_time":"2035-10-14T22:47:51.010Z"}
+18:38:50 [consumer] SUSPECTED card_testing card=C-833745 txn=txaa2468b93644 event_time=2035-10-14T23:04:19.985Z tiny_swipes=5
+18:38:51 [consumer] SUSPECTED card_testing card=C-921800 txn=tx520f8500ba22 event_time=2035-10-14T23:09:34.179Z tiny_swipes=5
+18:38:51 [consumer] SUSPECTED card_testing card=C-879799 txn=tx399b8f493b41 event_time=2035-10-14T23:11:35.668Z tiny_swipes=5
+18:38:52 [consumer] SUSPECTED card_testing card=C-420683 txn=txf5936251a09a event_time=2035-10-14T23:15:35.294Z tiny_swipes=5
+18:38:53 [consumer] messages=197690 swipes=197594 in_person=180612 duplicates=1036 suspected_travel=234 suppressed=117 excused=238 held=0 small=1748 suspected_testing=280 suppressed_testing=177 travel_alerts=117 testing_alerts=103 alerts_written=220
+18:38:53 [consumer] SUSPECTED card_testing card=C-658701 txn=txa926f40acaa0 event_time=2035-10-14T23:17:40.224Z tiny_swipes=5
+18:38:53 [consumer] SUSPECTED card_testing card=C-723359 txn=tx7177b42765ed event_time=2035-10-14T23:19:47.379Z tiny_swipes=5
+18:38:53 [consumer] SUSPECTED card_testing card=C-547225 txn=tx0e6f9cf60335 event_time=2035-10-14T23:22:11.735Z tiny_swipes=5
+18:38:54 [consumer] SUSPECTED card_testing card=C-100077 txn=txa5e0daa5fa2f event_time=2035-10-14T23:24:31.819Z tiny_swipes=5
+18:38:54 [consumer] SUSPECTED card_testing card=C-056496 txn=txafda48f95ab1 event_time=2035-10-14T23:26:35.008Z tiny_swipes=5
+18:38:55 [consumer] SUSPECTED card_testing card=C-311446 txn=tx4985532fe3de event_time=2035-10-14T23:33:55.482Z tiny_swipes=5
+18:38:56 [consumer] SUSPECTED card_testing card=C-406674 txn=tx0adcd88ab103 event_time=2035-10-14T23:36:59.266Z tiny_swipes=5
+18:38:57 [consumer] POST /alert alerts=11 status=200 reply={"accepted":11,"duplicates":0,"stream_time":"2035-10-14T23:41:31.743Z"}
+18:38:57 [consumer] SUSPECTED card_testing card=C-687782 txn=tx4440cea8002f event_time=2035-10-14T23:38:25.962Z tiny_swipes=5
+18:38:57 [consumer] SUSPECTED card_testing card=C-392817 txn=tx9d9bb20bcaae event_time=2035-10-14T23:38:44.726Z tiny_swipes=5
+18:38:57 [consumer] SUSPECTED card_testing card=C-925887 txn=txae7001814cb8 event_time=2035-10-14T23:40:54.315Z tiny_swipes=5
+18:38:58 [consumer] SUSPECTED card_testing card=C-467351 txn=txe7f4ab1576b7 event_time=2035-10-14T23:50:54.142Z tiny_swipes=5
+18:39:00 [consumer] EOS total_events=201145 events_received=201145
+18:39:00 [consumer] EOS marker for round prod-20261209T182000Z: sending 4 remaining alerts
+18:39:00 [consumer] EOS: detection finished, alerts_written=231, marker sent to fraud-alerts
+18:39:03 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:39:07 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2035-10-15T00:00:00.000Z"}
+18:39:07 [consumer] alerts done: read=231 posted=231 accepted=231 duplicates=0 dropped=0 buffered=0
+18:39:07 [consumer] POST /submit round_id=prod-20261209T182000Z events_received=201145 (EOS total_events=201145)
+18:39:07 [consumer] POST /submit status=200 reply={"status":"received","round_id":"prod-20261209T182000Z","student_id":"dqb5ee","secs_after_eos":7.2,"on_time":true,"alerts_received":231}
+18:39:07 [consumer] submit reply saved to logs/submit-prod-20261209T182000Z-20261209-183907.json
+18:39:13 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:39:23 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:39:33 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:39:43 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:39:53 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:40:03 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:40:13 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:40:23 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:40:33 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:40:43 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:40:53 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:41:03 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:41:13 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:41:23 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:41:33 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
+18:41:43 [consumer] messages=201147 swipes=201050 in_person=183762 duplicates=1050 suspected_travel=234 suppressed=117 excused=238 held=0 small=1832 suspected_testing=334 suppressed_testing=220 travel_alerts=117 testing_alerts=114 alerts_written=231
